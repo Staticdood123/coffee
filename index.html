@@ -1,0 +1,1143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Coffee</title>
+<meta name="description" content="A simple guide to the Ninja Luxe Café Pro ES701.">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#15100c">
+<meta name="format-detection" content="telephone=no">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Coffee">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icon-180.png">
+<link rel="icon" type="image/png" href="./icon-192.png">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{color-scheme:dark;--bg:#15100c;--panel:#211a14;--line:#43372b;--edge:#8a7762;--ink:#f5ecdf;--muted:#c4b29c;--accent:#e8ad5a;--milk:#f0dfc6;--warn:#ff9f8c;--tabs:64px;
+--sat:env(safe-area-inset-top,0px);--sab:env(safe-area-inset-bottom,0px);--sal:env(safe-area-inset-left,0px);--sar:env(safe-area-inset-right,0px)}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--bg);-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding:calc(var(--sat) + 72px) 0 calc(var(--tabs) + var(--sab) + 24px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 -apple-system,BlinkMacSystemFont,system-ui,"Segoe UI",Roboto,sans-serif;overflow-wrap:break-word;-webkit-tap-highlight-color:transparent}
+main{max-width:640px;margin:0 auto;padding:calc(var(--sat) + 20px) max(20px,var(--sar)) calc(var(--sab) + 40px) max(20px,var(--sal))}
+h1,h2,h3{line-height:1.15;margin:0;text-wrap:balance;letter-spacing:-.01em}
+h1{font-size:34px;font-weight:700}
+h2{font-size:30px;font-weight:700}
+h3{font-size:21px;font-weight:650;margin:36px 0 12px}
+p{margin:10px 0}ul,ol{margin:0;padding:0;list-style:none}
+a{color:var(--accent);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+h1:focus,h2:focus{outline:none}
+.sub,.note{color:var(--muted)}
+.note{display:block;font-size:17px;line-height:1.45;margin-top:4px}
+.warn{display:grid;grid-template-columns:22px 1fr;gap:8px;color:var(--warn);font-size:17px;line-height:1.4;margin:8px 0 0}
+.wi{width:22px;height:22px;margin-top:1px}
+.habit{display:inline-block;color:var(--accent);border:1px solid var(--accent);border-radius:99px;font-size:14px;line-height:1.3;padding:1px 9px;white-space:nowrap;vertical-align:2px}
+kbd{display:inline-block;font:600 .84em/1.3 inherit;font-family:inherit;letter-spacing:.03em;color:var(--ink);background:#33281e;border:1px solid var(--edge);border-bottom-width:3px;border-radius:7px;padding:2px 8px 1px;margin:1px 0;white-space:nowrap}
+.nw{white-space:nowrap}
+.set{font-weight:650;color:var(--accent)}
+code{font:600 1em ui-monospace,Menlo,monospace;color:var(--accent)}
+.chev{width:20px;height:20px;flex:none;color:var(--muted)}
+
+/* menus */
+.menu li+li{border-top:1px solid var(--line)}
+.row{display:flex;align-items:center;gap:16px;min-height:80px;padding:12px 0;color:var(--ink);text-decoration:none}
+.row:active{background:var(--panel)}
+.row>span{flex:1}
+.row b{display:block;font-size:21px;line-height:1.25;font-weight:650}
+.row small{display:block;font-size:16px;line-height:1.35;color:var(--muted)}
+.row .status{color:var(--ink)}
+.status:empty{display:none}
+.due{color:var(--accent);font-weight:650}
+.ic{width:54px;height:54px;flex:none}
+.brand{color:var(--muted);margin:0 0 6px;font-size:16px}
+.offline{color:var(--muted);font-size:16px;margin:8px 0 0}
+.offline::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--accent);margin-right:8px;vertical-align:2px}
+
+/* recipe facts */
+.glance{display:grid;border:1px solid var(--line);border-radius:14px;background:var(--panel);margin:16px 0 8px;padding:4px 16px}
+.glance div{display:grid;grid-template-columns:84px 1fr;gap:12px;padding:11px 0}
+.glance div+div{border-top:1px solid var(--line)}
+dt{color:var(--muted)}dd{margin:0;font-weight:600}
+
+/* steps */
+.steps>li{position:relative;padding:0 0 22px 50px;font-size:19px;line-height:1.42;min-height:56px}
+.steps>li>i{position:absolute;left:0;top:-3px;width:34px;height:34px;border:1.500px solid var(--accent);border-radius:50%;color:var(--accent);font:650 17px/31px system-ui,-apple-system,sans-serif;text-align:center}
+.fig{display:block;width:100%;max-width:320px;height:auto;margin:14px 0 4px}
+@media(max-width:389px){.fig{width:calc(100% + 50px);margin-left:-50px}}
+main a:not([class]){padding:14px 0}
+.either{display:grid;gap:10px;margin-top:10px}
+.either>div{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:12px 14px}
+.either b.k{display:block;color:var(--accent)}
+.box{border:1px solid var(--line);border-radius:14px;padding:16px;margin:28px 0 0}
+.box h3{margin:0 0 6px}
+.dots li{position:relative;padding:6px 0 6px 22px}
+.dots li::before{content:"";position:absolute;left:4px;top:1.150em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.count{counter-reset:c}.count li{counter-increment:c;padding:5px 0 5px 28px;position:relative}
+.count li::before{content:counter(c) ".";position:absolute;left:0;color:var(--accent);font-weight:650}
+.tip{border-left:0;color:var(--ink);margin:12px 0}
+
+/* checklists */
+.check>li{padding:12px 0;font-size:19px;line-height:1.4}
+.check>li+li{border-top:1px solid var(--line)}
+.check label{display:grid;grid-template-columns:32px 1fr;gap:14px;align-items:start;min-height:48px;padding:8px 0;margin:-8px 0;cursor:pointer}
+.check input{appearance:none;-webkit-appearance:none;width:32px;height:32px;margin:-2px 0 0;border:2px solid var(--edge);border-radius:9px;background:var(--panel);display:grid;place-items:center}
+.check input:checked{background:var(--accent);border-color:var(--accent)}
+.check input:checked::after{content:"";width:9px;height:16px;border:solid var(--bg);border-width:0 3px 3px 0;transform:translateY(-2px) rotate(45deg)}
+.js .check .more{margin-left:46px}
+.check input:checked+.t{color:var(--muted)}
+.more a.btn{margin-top:6px}
+
+.btn{appearance:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:10px 20px;border:1px solid var(--edge);border-radius:12px;background:none;color:var(--ink);font:600 18px/1.25 -apple-system,system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.btn.main{background:var(--accent);border-color:var(--accent);color:#1b120a}
+.btn:active{opacity:.75}
+.done{margin:20px 0 0;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.done:empty{display:none}
+.done p{margin:0;flex-basis:100%}
+.done .main{flex:1 1 180px}
+
+/* fold-outs */
+.q{border-top:1px solid var(--line)}
+.q:last-of-type{border-bottom:1px solid var(--line)}
+.q>summary{display:flex;align-items:center;gap:12px;min-height:60px;padding:12px 0;font-size:19px;line-height:1.35;font-weight:600;cursor:pointer;list-style:none}
+.q>summary::-webkit-details-marker{display:none}
+.q>summary>span{flex:1}
+.q>summary .chev{transform:rotate(90deg)}
+.q[open]>summary .chev{transform:rotate(-90deg)}
+.q>div{padding:0 0 18px}
+.fold{margin:20px 0 0}
+
+/* lists of facts */
+.facts{margin-top:18px}h3+.facts{margin-top:0}
+.facts>li{padding:14px 0;border-top:1px solid var(--line)}
+.facts>li:last-child{border-bottom:1px solid var(--line)}
+.facts b.k{display:block;font-weight:600;margin-bottom:3px}
+.facts .basket{display:grid;grid-template-columns:112px 1fr;gap:18px;align-items:center}
+.bask{width:112px}
+.basket b{font-size:21px}
+
+/* page headings, before the app layer switches on */
+.page{border-top:1px solid var(--line);margin-top:48px;padding-top:28px}
+.page>summary{list-style:none;cursor:pointer;min-height:48px}
+.page>summary::-webkit-details-marker{display:none}
+section.view+section.view,.page+section.view{margin-top:72px;padding-top:40px;border-top:3px solid var(--accent)}
+.tabbar,.bar,.offline[hidden],[hidden]{display:none}
+
+/* app layer: only when JavaScript is running */
+.js main{padding-bottom:calc(var(--tabs) + var(--sab) + 40px)}
+.js .view{display:none;margin:0;padding:0;border:0}
+.js section.view.on,.js .page.on{display:block;margin:0;padding:0;border:0}
+.js .page>summary{display:none}
+.js .bar{display:flex;position:sticky;top:0;z-index:2;background:var(--bg);margin:calc(-20px - var(--sat)) -20px 14px;padding:calc(var(--sat) + 6px) 20px 6px;border-bottom:1px solid var(--line)}
+.back{appearance:none;display:inline-flex;align-items:center;gap:4px;min-height:48px;min-width:48px;padding:0 14px 0 0;border:0;background:none;color:var(--accent);font:600 18px -apple-system,system-ui,sans-serif;cursor:pointer}
+.back .chev{color:inherit;transform:rotate(180deg);width:24px;height:24px;margin-left:-6px}
+.js .top{display:block;position:fixed;z-index:3;inset:0 0 auto;height:var(--sat);background:var(--bg)}
+.top{display:none}
+.js .tabbar{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;z-index:3;left:0;right:0;bottom:0;background:var(--panel);border-top:1px solid var(--line);padding:0 var(--sar) var(--sab) var(--sal)}
+.tabbar a{display:grid;justify-items:center;align-content:center;gap:2px;height:var(--tabs);color:var(--muted);text-decoration:none;font-size:15px;line-height:1.2;font-weight:600}
+.tabbar a:focus-visible{outline-offset:-4px}
+.tabbar a[aria-current]{color:var(--accent)}
+.ui{width:27px;height:27px}
+.wake{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:6px 0;margin:4px 0 0;border:0;background:none;color:var(--ink);font:500 17px/1.3 -apple-system,system-ui,sans-serif;text-align:left;cursor:pointer}
+.wake span{flex:1}
+.wake i{width:52px;height:32px;flex:none;border-radius:99px;border:2px solid var(--edge);position:relative}
+.wake i::after{content:"";position:absolute;left:4px;top:4px;width:20px;height:20px;border-radius:50%;background:var(--edge);transition:transform .15s}
+.wake[aria-checked=true] i{background:var(--accent);border-color:var(--accent)}
+.wake[aria-checked=true] i::after{background:var(--bg);transform:translateX(20px)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+@media print{.js .view{display:block!important}.js .tabbar,.js .bar{display:none}}
+</style>
+</head>
+<body>
+<div class="top"></div>
+<main>
+<section class="view on" id="make">
+<p class="brand">Ninja Luxe Café Pro, ES701</p>
+<h1>What are you making?</h1>
+<p class="offline" role="status" hidden>Saved for offline</p>
+<h3>Hot</h3>
+<ul class="menu"><li><a class="row" href="#latte"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><path d="M9.500 26h23v8c0 4-3 6.500-7 6.500h-9c-4 0-7-2.500-7-6.500z" fill="var(--accent)" stroke="none"/><path d="M9.500 17h23v9h-23z" fill="var(--milk)" stroke="none"/><path d="M9 14h24v20c0 4-3 7-7 7H16c-4 0-7-3-7-7z"/><path d="M33 19h3c7 0 7 13 0 13h-3"/></svg><span><b>Latte</b><small>Espresso with silky milk</small></span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li><a class="row" href="#cappuccino"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><path d="M7 24h28c0 10-5 15-10 15h-8c-5 0-10-5-10-15z" fill="var(--accent)" stroke="none"/><path d="M7 23c0-8 7-6 8-9 4-3 9-2 11 1 5-1 9 3 9 8z" fill="var(--milk)" stroke="none"/><path d="M6 23h30c0 11-5 16-11 16h-8C11 39 6 34 6 23z M36 26c7-2 8 8-2 8 M10 43h22"/></svg><span><b>Cappuccino</b><small>Espresso with thick foam</small></span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li><a class="row" href="#espresso"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><path d="M13 28h18c0 6-3 9-6 9h-6c-3 0-6-3-6-9z" fill="var(--accent)" stroke="none"/><path d="M12 21h20v7c0 6-4 9-7 9h-6c-3 0-7-3-7-9z M32 24c6-1 6 7-1 7 M8 42h28"/></svg><span><b>Espresso</b><small>One shot or two</small></span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li><a class="row" href="#americano"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><path d="M9.500 24h23v10c0 4-3 6.500-7 6.500h-9c-4 0-7-2.500-7-6.500z" fill="var(--accent)" stroke="none"/><path d="M9 14h24v20c0 4-3 7-7 7H16c-4 0-7-3-7-7z"/><path d="M33 19h3c7 0 7 13 0 13h-3"/><path d="M17 9c-2-2 2-3 0-5 M25 9c-2-2 2-3 0-5"/></svg><span><b>Americano</b><small>Longer espresso, 4.5 oz</small></span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li><a class="row" href="#coffee"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><path d="M9.500 18h23v16c0 4-3 6.500-7 6.500h-9c-4 0-7-2.500-7-6.500z" fill="var(--accent)" stroke="none"/><path d="M9 14h24v20c0 4-3 7-7 7H16c-4 0-7-3-7-7z"/><path d="M33 19h3c7 0 7 13 0 13h-3"/></svg><span><b>Regular coffee</b><small>An everyday mug, 6 to 18 oz</small></span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a></li></ul>
+<h3>Cold</h3>
+<ul class="menu"><li><a class="row" href="#iced-coffee"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><path d="M14 15h20l-2.300 26.500H16.300z" fill="var(--accent)" stroke="none" opacity=".8"/><path d="M13 6h22l-3 36H16z"/><path d="M17 15l6-2 2 6-6 2z M26 20l5 1-1 6-5-1z"/></svg><span><b>Iced coffee</b><small>Brewed over ice, 6 to 18 oz</small></span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li><a class="row" href="#cold-brew"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><path d="M13.700 12h20.600L31.700 41.500H16.300z" fill="var(--accent)" stroke="none"/><path d="M13 6h22l-3 36H16z"/><path d="M27 31L33 2"/></svg><span><b>Cold brew</b><small>Cold brew over ice, 6 to 18 oz</small></span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li><a class="row" href="#iced-latte"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14h20l-1 12H15z" fill="var(--accent)" stroke="none"/><path d="M15 26h18l-1.300 15.500H16.300z" fill="var(--milk)" stroke="none"/><path d="M13 6h22l-3 36H16z"/></svg><span><b>Iced latte</b><small>Espresso over ice and cold milk</small></span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a></li></ul>
+<h3>No coffee</h3>
+<ul class="menu"><li><a class="row" href="#hot-water"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><path d="M8 20h26v8c0 8-5 12-9 12h-8c-4 0-9-4-9-12z M34 23c8-1 8 10-1 10 M16 14c-3-3 3-4 0-8 M25 14c-3-3 3-4 0-8"/></svg><span><b>Hot water for tea</b><small>8 oz, at three heat levels</small></span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a></li></ul>
+</section>
+<details class="view page" id="latte" data-tab="make" data-steps open>
+<summary><h2>Latte</h2></summary>
+
+<dl class="glance"><div><dt>Basket</dt><dd>Double</dd></div><div><dt>Cup size</dt><dd>Bigger than 9.5 oz</dd></div><div><dt>Tamp?</dt><dd>Yes, twice</dd></div></dl>
+<p class="sub">Makes about 9.5 oz: 1.5 oz of espresso and 8 oz of milk.</p>
+<div class="steps-start"></div><h3>Get ready</h3>
+<ol class="steps" role="list" start="1">
+<li><i>1</i>Check the water in the tank is above the <strong>MIN</strong> line.</li>
+<li><i>2</i>Check there are whole beans in the hopper (the bean container on top).<p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>Need to add beans? Unplug the machine first.</span></p></li>
+<li><i>3</i>Put the <strong>Double</strong> basket in the portafilter (the handle that holds the coffee).</li>
+</ol>
+<h3>Grind</h3>
+<ol class="steps" role="list" start="4">
+<li><i>4</i>Set the portafilter level in the grinding cradle (the holder where the ground coffee drops in).</li>
+<li><i>5</i><strong>Let go of it.</strong><span class="note">The machine is weighing it.</span></li>
+<li><i>6</i>Turn the center dial to <b class="set">Double espresso</b> (1.5 oz).<span class="note">If the size is different, press <kbd>SIZE</kbd> to change it.</span></li>
+<li><i>7</i>Turn the grind dial until <b class="set">CURRENT</b> matches <b class="set">RECOMMENDED</b>.<span class="note">1 is the finest grind, 25 is the coarsest.</span></li>
+<li><i>8</i>Press <span class="nw"><kbd>START GRIND</kbd>.</span><span class="note">It beeps at the start and again at the end. Wait for the end beep.</span></li>
+</ol>
+<h3>Tamp</h3>
+<ol class="steps" role="list" start="9">
+<li><i>9</i>Push the tamp lever down firmly until it stops, then release.<span class="note">This is tamping: pressing the coffee flat.</span></li>
+<li><i>10</i>Push it down and release <strong>once more</strong>.<span class="note">The bar turns green after two good tamps.</span></li>
+</ol>
+<h3>Brew</h3>
+<ol class="steps" role="list" start="11">
+<li><i>11</i>Line up the orange dot on the portafilter with the orange dot on the machine.<svg class="fig" viewBox="0 0 300 176" role="img" aria-label="The orange dot on the portafilter sits directly below the orange dot on the machine" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M62 14h176v34c0 7-5 12-12 12H74c-7 0-12-5-12-12z"/>
+<path d="M88 104h124c5 0 8 3 8 8v6c0 5-3 8-8 8H88c-5 0-8-3-8-8v-6c0-5 3-8 8-8z"/><path d="M94 126l8 26h96l8-26 M138 152v12h24v-12"/>
+<path d="M220 110h52c9 0 14 3 14 8s-5 8-14 8h-54"/>
+<circle cx="112" cy="46" r="6.500" fill="var(--accent)" stroke="none"/><circle cx="112" cy="115" r="6.500" fill="var(--accent)" stroke="none"/>
+<path d="M112 60v38" stroke="var(--accent)" stroke-dasharray="1 7" stroke-width="3"/>
+<text x="130" y="41" text-anchor="start" fill="currentColor" stroke="none" font-size="16">Machine</text><text x="126" y="87" text-anchor="start" fill="currentColor" stroke="none" font-size="16">Dots line up</text></svg></li>
+<li><i>12</i>Turn the portafilter until it reaches the lock arrow.</li>
+<li><i>13</i>Put your cup under the portafilter.<span class="note">Small cup? Use the flip-down tray to raise it. Tall mug, up to 8 inches? Take out the center drip tray.</span></li>
+<li><i>14</i>Press <span class="nw"><kbd>START BREW</kbd>.</span><span class="note">It beeps when it’s done. A good shot pours slowly and steadily, with a caramel-colored layer (crema) on top.</span><p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>Never remove the portafilter while it is brewing. It is under pressure.</span></p></li>
+</ol>
+<h3>Milk</h3>
+<ol class="steps" role="list" start="15">
+<li><i>15</i>Make sure the whisk is in the milk jug.</li>
+<li><i>16</i>Pour 8 oz of milk into the jug, up to the <b class="set">LATTE</b> line.<span class="note">Stay between MIN and MAX. Whole milk froths best. For plant milk, choose a barista-style one.</span></li>
+<li><i>17</i>Dry the bottom of the jug.</li>
+<li><i>18</i>Set the jug on its platform with the steam wand inside.<svg class="fig" viewBox="0 0 300 204" role="img" aria-label="Milk jug on its platform, whisk at the bottom, with the steam wand inside the jug" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M56 180h128l10 14H46z"/>
+<path d="M74 70h92l-5 108H79z"/><path d="M74 70l-13-10 M166 92c30-4 34 58-3 56"/>
+<path d="M76.400 118h87.200l-2.800 58H79.200z" fill="var(--milk)" fill-opacity=".22" stroke="none"/><path d="M76.500 118h87"/>
+<ellipse cx="114" cy="168" rx="19" ry="5"/><path d="M95 168c4-15 34-15 38 0 M114 156v12"/>
+<path d="M138 14v28c0 8-8 12-8 22v74" stroke="var(--accent)" stroke-width="5"/>
+<text x="152" y="34" text-anchor="start" fill="currentColor" stroke="none" font-size="16">Steam wand</text><text x="210" y="190" text-anchor="start" fill="currentColor" stroke="none" font-size="16">Platform</text></svg></li>
+<li><i>19</i>Press <kbd>MILK TYPE</kbd> to choose <b class="set">DAIRY</b> or <b class="set">PLANT-BASED</b>.</li>
+<li><i>20</i>Turn the froth dial to <b class="set">Thin</b>.</li>
+<li><i>21</i>Press <span class="nw"><kbd>START FROTH</kbd>.</span><span class="note">It beeps when it’s done.</span></li>
+<li><i>22</i>Take the jug off.<p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>The wand and jug can burn.</span></p></li>
+<li><i>23</i><strong>Wipe the wand right away</strong> with a damp cloth.<p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>Careful, it’s hot.</span></p></li>
+<li><i>24</i>Push the wand down with no jug there.<span class="note">It cleans itself with a burst of steam. If the <kbd>PURGE</kbd> light comes on, press <span class="nw"><kbd>PURGE</kbd>.</span></span></li>
+<li><i>25</i>Tap and swirl the jug to pop any big bubbles.</li>
+<li><i>26</i>Pour the milk over the coffee.<span class="note">Never froth milk inside the coffee cup.</span></li>
+</ol>
+<div class="box"><h3>Clean up now</h3><ul class="dots"><li>Remove the portafilter carefully and knock out the grounds.</li><li>Rinse the portafilter and basket.</li><li>Hand-wash the milk jug.</li><li>Rinse the whisk.</li><li>Empty the drip tray if the orange marker is showing.</li></ul></div>
+<div class="fold"><details class="q" open><summary><span>If <b class="set">RINSE</b> shows on the machine</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></summary><div><ol class="count"><li>Remove the portafilter.</li><li>Put a cup of 12 oz or more underneath.</li><li>Press <span class="nw"><kbd>START BREW</kbd>.</span></li><li>Throw the water away. It’s about 8 oz. Careful, it can burn.</li></ol></div></details></div>
+<p>Not quite right?</p><a class="btn" href="#taste">Fix the taste</a>
+</details>
+<details class="view page" id="cappuccino" data-tab="make" data-steps open>
+<summary><h2>Cappuccino</h2></summary>
+
+<dl class="glance"><div><dt>Basket</dt><dd>Double</dd></div><div><dt>Cup size</dt><dd>Room for 1.5 oz of coffee plus foamy milk</dd></div><div><dt>Tamp?</dt><dd>Yes, twice</dd></div></dl>
+
+<div class="steps-start"></div><h3>Get ready</h3>
+<ol class="steps" role="list" start="1">
+<li><i>1</i>Check the water in the tank is above the <strong>MIN</strong> line.</li>
+<li><i>2</i>Check there are whole beans in the hopper (the bean container on top).<p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>Need to add beans? Unplug the machine first.</span></p></li>
+<li><i>3</i>Put the <strong>Double</strong> basket in the portafilter (the handle that holds the coffee).</li>
+</ol>
+<h3>Grind</h3>
+<ol class="steps" role="list" start="4">
+<li><i>4</i>Set the portafilter level in the grinding cradle (the holder where the ground coffee drops in).</li>
+<li><i>5</i><strong>Let go of it.</strong><span class="note">The machine is weighing it.</span></li>
+<li><i>6</i>Turn the center dial to <b class="set">Double espresso</b> (1.5 oz).<span class="note">If the size is different, press <kbd>SIZE</kbd> to change it.</span></li>
+<li><i>7</i>Turn the grind dial until <b class="set">CURRENT</b> matches <b class="set">RECOMMENDED</b>.<span class="note">1 is the finest grind, 25 is the coarsest.</span></li>
+<li><i>8</i>Press <span class="nw"><kbd>START GRIND</kbd>.</span><span class="note">It beeps at the start and again at the end. Wait for the end beep.</span></li>
+</ol>
+<h3>Tamp</h3>
+<ol class="steps" role="list" start="9">
+<li><i>9</i>Push the tamp lever down firmly until it stops, then release.<span class="note">This is tamping: pressing the coffee flat.</span></li>
+<li><i>10</i>Push it down and release <strong>once more</strong>.<span class="note">The bar turns green after two good tamps.</span></li>
+</ol>
+<h3>Brew</h3>
+<ol class="steps" role="list" start="11">
+<li><i>11</i>Line up the orange dot on the portafilter with the orange dot on the machine.<svg class="fig" viewBox="0 0 300 176" role="img" aria-label="The orange dot on the portafilter sits directly below the orange dot on the machine" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M62 14h176v34c0 7-5 12-12 12H74c-7 0-12-5-12-12z"/>
+<path d="M88 104h124c5 0 8 3 8 8v6c0 5-3 8-8 8H88c-5 0-8-3-8-8v-6c0-5 3-8 8-8z"/><path d="M94 126l8 26h96l8-26 M138 152v12h24v-12"/>
+<path d="M220 110h52c9 0 14 3 14 8s-5 8-14 8h-54"/>
+<circle cx="112" cy="46" r="6.500" fill="var(--accent)" stroke="none"/><circle cx="112" cy="115" r="6.500" fill="var(--accent)" stroke="none"/>
+<path d="M112 60v38" stroke="var(--accent)" stroke-dasharray="1 7" stroke-width="3"/>
+<text x="130" y="41" text-anchor="start" fill="currentColor" stroke="none" font-size="16">Machine</text><text x="126" y="87" text-anchor="start" fill="currentColor" stroke="none" font-size="16">Dots line up</text></svg></li>
+<li><i>12</i>Turn the portafilter until it reaches the lock arrow.</li>
+<li><i>13</i>Put your cup under the portafilter.<span class="note">Small cup? Use the flip-down tray to raise it. Tall mug, up to 8 inches? Take out the center drip tray.</span></li>
+<li><i>14</i>Press <span class="nw"><kbd>START BREW</kbd>.</span><span class="note">It beeps when it’s done. A good shot pours slowly and steadily, with a caramel-colored layer (crema) on top.</span><p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>Never remove the portafilter while it is brewing. It is under pressure.</span></p></li>
+</ol>
+<h3>Milk</h3>
+<ol class="steps" role="list" start="15">
+<li><i>15</i>Make sure the whisk is in the milk jug.</li>
+<li><i>16</i>Pour milk into the jug, up to the <b class="set">CAPPUCCINO</b> line.<span class="note">Stay between MIN and MAX. Whole milk froths best. For plant milk, choose a barista-style one.</span></li>
+<li><i>17</i>Dry the bottom of the jug.</li>
+<li><i>18</i>Set the jug on its platform with the steam wand inside.<svg class="fig" viewBox="0 0 300 204" role="img" aria-label="Milk jug on its platform, whisk at the bottom, with the steam wand inside the jug" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M56 180h128l10 14H46z"/>
+<path d="M74 70h92l-5 108H79z"/><path d="M74 70l-13-10 M166 92c30-4 34 58-3 56"/>
+<path d="M76.400 118h87.200l-2.800 58H79.200z" fill="var(--milk)" fill-opacity=".22" stroke="none"/><path d="M76.500 118h87"/>
+<ellipse cx="114" cy="168" rx="19" ry="5"/><path d="M95 168c4-15 34-15 38 0 M114 156v12"/>
+<path d="M138 14v28c0 8-8 12-8 22v74" stroke="var(--accent)" stroke-width="5"/>
+<text x="152" y="34" text-anchor="start" fill="currentColor" stroke="none" font-size="16">Steam wand</text><text x="210" y="190" text-anchor="start" fill="currentColor" stroke="none" font-size="16">Platform</text></svg></li>
+<li><i>19</i>Press <kbd>MILK TYPE</kbd> to choose <b class="set">DAIRY</b> or <b class="set">PLANT-BASED</b>.</li>
+<li><i>20</i>Turn the froth dial to <b class="set">Thick</b>.</li>
+<li><i>21</i>Press <span class="nw"><kbd>START FROTH</kbd>.</span><span class="note">It beeps when it’s done.</span></li>
+<li><i>22</i>Take the jug off.<p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>The wand and jug can burn.</span></p></li>
+<li><i>23</i><strong>Wipe the wand right away</strong> with a damp cloth.<p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>Careful, it’s hot.</span></p></li>
+<li><i>24</i>Push the wand down with no jug there.<span class="note">It cleans itself with a burst of steam. If the <kbd>PURGE</kbd> light comes on, press <span class="nw"><kbd>PURGE</kbd>.</span></span></li>
+<li><i>25</i>Tap and swirl the jug to pop any big bubbles.</li>
+<li><i>26</i>Pour the milk over the coffee.<span class="note">Never froth milk inside the coffee cup.</span></li>
+</ol>
+<div class="box"><h3>Clean up now</h3><ul class="dots"><li>Remove the portafilter carefully and knock out the grounds.</li><li>Rinse the portafilter and basket.</li><li>Hand-wash the milk jug.</li><li>Rinse the whisk.</li><li>Empty the drip tray if the orange marker is showing.</li></ul></div>
+<div class="fold"><details class="q" open><summary><span>If <b class="set">RINSE</b> shows on the machine</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></summary><div><ol class="count"><li>Remove the portafilter.</li><li>Put a cup of 12 oz or more underneath.</li><li>Press <span class="nw"><kbd>START BREW</kbd>.</span></li><li>Throw the water away. It’s about 8 oz. Careful, it can burn.</li></ol></div></details></div>
+<p>Not quite right?</p><a class="btn" href="#taste">Fix the taste</a>
+</details>
+<details class="view page" id="espresso" data-tab="make" data-steps open>
+<summary><h2>Espresso</h2></summary>
+
+<dl class="glance"><div><dt>Basket</dt><dd>Single or Double</dd></div><div><dt>Cup size</dt><dd>Small: holds 0.8 oz or 1.5 oz</dd></div><div><dt>Tamp?</dt><dd>Yes, twice</dd></div></dl>
+
+<div class="steps-start"></div><h3>Get ready</h3>
+<ol class="steps" role="list" start="1">
+<li><i>1</i>Check the water in the tank is above the <strong>MIN</strong> line.</li>
+<li><i>2</i>Check there are whole beans in the hopper (the bean container on top).<p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>Need to add beans? Unplug the machine first.</span></p></li>
+<li><i>3</i>Put the <strong>Single</strong> or <strong>Double</strong> basket in the portafilter (the handle that holds the coffee).<span class="note">Single makes 0.8 oz. Double makes 1.5 oz.</span></li>
+</ol>
+<h3>Grind</h3>
+<ol class="steps" role="list" start="4">
+<li><i>4</i>Set the portafilter level in the grinding cradle (the holder where the ground coffee drops in).</li>
+<li><i>5</i><strong>Let go of it.</strong><span class="note">The machine is weighing it.</span></li>
+<li><i>6</i>Turn the center dial to espresso: <b class="set">Single</b> (0.8 oz) or <b class="set">Double</b> (1.5 oz).<span class="note">Match it to the basket you put in. If the size is different, press <kbd>SIZE</kbd> to change it.</span></li>
+<li><i>7</i>Turn the grind dial until <b class="set">CURRENT</b> matches <b class="set">RECOMMENDED</b>.<span class="note">1 is the finest grind, 25 is the coarsest.</span></li>
+<li><i>8</i>Press <span class="nw"><kbd>START GRIND</kbd>.</span><span class="note">It beeps at the start and again at the end. Wait for the end beep.</span></li>
+</ol>
+<h3>Tamp</h3>
+<ol class="steps" role="list" start="9">
+<li><i>9</i>Push the tamp lever down firmly until it stops, then release.<span class="note">This is tamping: pressing the coffee flat.</span></li>
+<li><i>10</i>Push it down and release <strong>once more</strong>.<span class="note">The bar turns green after two good tamps.</span></li>
+</ol>
+<h3>Brew</h3>
+<ol class="steps" role="list" start="11">
+<li><i>11</i>Line up the orange dot on the portafilter with the orange dot on the machine.<svg class="fig" viewBox="0 0 300 176" role="img" aria-label="The orange dot on the portafilter sits directly below the orange dot on the machine" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M62 14h176v34c0 7-5 12-12 12H74c-7 0-12-5-12-12z"/>
+<path d="M88 104h124c5 0 8 3 8 8v6c0 5-3 8-8 8H88c-5 0-8-3-8-8v-6c0-5 3-8 8-8z"/><path d="M94 126l8 26h96l8-26 M138 152v12h24v-12"/>
+<path d="M220 110h52c9 0 14 3 14 8s-5 8-14 8h-54"/>
+<circle cx="112" cy="46" r="6.500" fill="var(--accent)" stroke="none"/><circle cx="112" cy="115" r="6.500" fill="var(--accent)" stroke="none"/>
+<path d="M112 60v38" stroke="var(--accent)" stroke-dasharray="1 7" stroke-width="3"/>
+<text x="130" y="41" text-anchor="start" fill="currentColor" stroke="none" font-size="16">Machine</text><text x="126" y="87" text-anchor="start" fill="currentColor" stroke="none" font-size="16">Dots line up</text></svg></li>
+<li><i>12</i>Turn the portafilter until it reaches the lock arrow.</li>
+<li><i>13</i>Put your cup under the portafilter.<span class="note">Small cup? Use the flip-down tray to raise it. Tall mug, up to 8 inches? Take out the center drip tray.</span></li>
+<li><i>14</i>Press <span class="nw"><kbd>START BREW</kbd>.</span><span class="note">It beeps when it’s done. A good shot pours slowly and steadily, with a caramel-colored layer (crema) on top.</span><p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>Never remove the portafilter while it is brewing. It is under pressure.</span></p></li>
+</ol>
+<div class="box"><h3>Clean up now</h3><ul class="dots"><li>Remove the portafilter carefully and knock out the grounds.</li><li>Rinse the portafilter and basket.</li><li>Empty the drip tray if the orange marker is showing.</li></ul></div>
+<div class="fold"><details class="q" open><summary><span>If <b class="set">RINSE</b> shows on the machine</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></summary><div><ol class="count"><li>Remove the portafilter.</li><li>Put a cup of 12 oz or more underneath.</li><li>Press <span class="nw"><kbd>START BREW</kbd>.</span></li><li>Throw the water away. It’s about 8 oz. Careful, it can burn.</li></ol></div></details></div>
+<p>Not quite right?</p><a class="btn" href="#taste">Fix the taste</a>
+</details>
+<details class="view page" id="americano" data-tab="make" data-steps open>
+<summary><h2>Americano</h2></summary>
+
+<dl class="glance"><div><dt>Basket</dt><dd>Double</dd></div><div><dt>Cup size</dt><dd>Bigger than 4.5 oz</dd></div><div><dt>Tamp?</dt><dd>Yes, twice</dd></div></dl>
+
+<div class="steps-start"></div><h3>Get ready</h3>
+<ol class="steps" role="list" start="1">
+<li><i>1</i>Check the water in the tank is above the <strong>MIN</strong> line.</li>
+<li><i>2</i>Check there are whole beans in the hopper (the bean container on top).<p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>Need to add beans? Unplug the machine first.</span></p></li>
+<li><i>3</i>Put the <strong>Double</strong> basket in the portafilter (the handle that holds the coffee).</li>
+</ol>
+<h3>Grind</h3>
+<ol class="steps" role="list" start="4">
+<li><i>4</i>Set the portafilter level in the grinding cradle (the holder where the ground coffee drops in).</li>
+<li><i>5</i><strong>Let go of it.</strong><span class="note">The machine is weighing it.</span></li>
+<li><i>6</i>Turn the center dial to <b class="set">Americano</b> (4.5 oz).<span class="note">If the size is different, press <kbd>SIZE</kbd> to change it.</span></li>
+<li><i>7</i>Turn the grind dial until <b class="set">CURRENT</b> matches <b class="set">RECOMMENDED</b>.<span class="note">1 is the finest grind, 25 is the coarsest.</span></li>
+<li><i>8</i>Press <span class="nw"><kbd>START GRIND</kbd>.</span><span class="note">It beeps at the start and again at the end. Wait for the end beep.</span></li>
+</ol>
+<h3>Tamp</h3>
+<ol class="steps" role="list" start="9">
+<li><i>9</i>Push the tamp lever down firmly until it stops, then release.<span class="note">This is tamping: pressing the coffee flat.</span></li>
+<li><i>10</i>Push it down and release <strong>once more</strong>.<span class="note">The bar turns green after two good tamps.</span></li>
+</ol>
+<h3>Brew</h3>
+<ol class="steps" role="list" start="11">
+<li><i>11</i>Line up the orange dot on the portafilter with the orange dot on the machine.<svg class="fig" viewBox="0 0 300 176" role="img" aria-label="The orange dot on the portafilter sits directly below the orange dot on the machine" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M62 14h176v34c0 7-5 12-12 12H74c-7 0-12-5-12-12z"/>
+<path d="M88 104h124c5 0 8 3 8 8v6c0 5-3 8-8 8H88c-5 0-8-3-8-8v-6c0-5 3-8 8-8z"/><path d="M94 126l8 26h96l8-26 M138 152v12h24v-12"/>
+<path d="M220 110h52c9 0 14 3 14 8s-5 8-14 8h-54"/>
+<circle cx="112" cy="46" r="6.500" fill="var(--accent)" stroke="none"/><circle cx="112" cy="115" r="6.500" fill="var(--accent)" stroke="none"/>
+<path d="M112 60v38" stroke="var(--accent)" stroke-dasharray="1 7" stroke-width="3"/>
+<text x="130" y="41" text-anchor="start" fill="currentColor" stroke="none" font-size="16">Machine</text><text x="126" y="87" text-anchor="start" fill="currentColor" stroke="none" font-size="16">Dots line up</text></svg></li>
+<li><i>12</i>Turn the portafilter until it reaches the lock arrow.</li>
+<li><i>13</i>Put your cup under the portafilter.<span class="note">Small cup? Use the flip-down tray to raise it. Tall mug, up to 8 inches? Take out the center drip tray.</span></li>
+<li><i>14</i>Press <span class="nw"><kbd>START BREW</kbd>.</span><span class="note">It beeps when it’s done.</span><p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>Never remove the portafilter while it is brewing. It is under pressure.</span></p></li>
+</ol>
+<div class="box"><h3>Clean up now</h3><ul class="dots"><li>Remove the portafilter carefully and knock out the grounds.</li><li>Rinse the portafilter and basket.</li><li>Empty the drip tray if the orange marker is showing.</li></ul></div>
+<div class="fold"><details class="q" open><summary><span>If <b class="set">RINSE</b> shows on the machine</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></summary><div><ol class="count"><li>Remove the portafilter.</li><li>Put a cup of 12 oz or more underneath.</li><li>Press <span class="nw"><kbd>START BREW</kbd>.</span></li><li>Throw the water away. It’s about 8 oz. Careful, it can burn.</li></ol></div></details></div>
+<p>Not quite right?</p><a class="btn" href="#taste">Fix the taste</a>
+</details>
+<details class="view page" id="coffee" data-tab="make" data-steps open>
+<summary><h2>Regular coffee</h2></summary>
+
+<dl class="glance"><div><dt>Basket</dt><dd>Luxe (the biggest)</dd></div><div><dt>Cup size</dt><dd>Bigger than the size you pick, 6 to 18 oz</dd></div><div><dt>Tamp?</dt><dd>Only for 16 or 18 oz</dd></div></dl>
+
+<div class="steps-start"></div><h3>Get ready</h3>
+<ol class="steps" role="list" start="1">
+<li><i>1</i>Check the water tank has at least <strong>18 oz</strong> in it.</li>
+<li><i>2</i>Check there are whole beans in the hopper (the bean container on top).<p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>Need to add beans? Unplug the machine first.</span></p></li>
+<li><i>3</i>Put the <strong>Luxe</strong> basket, the biggest one, in the portafilter (the handle that holds the coffee).</li>
+</ol>
+<h3>Grind</h3>
+<ol class="steps" role="list" start="4">
+<li><i>4</i>Set the portafilter level in the grinding cradle (the holder where the ground coffee drops in).</li>
+<li><i>5</i><strong>Let go of it.</strong><span class="note">The machine is weighing it.</span></li>
+<li><i>6</i>Turn the center dial to <b class="set">CLASSIC</b> or <b class="set">RICH</b>.</li>
+<li><i>7</i>Press <kbd>SIZE</kbd> to choose from 6 to 18 oz.</li>
+<li><i>8</i>Turn the grind dial until <b class="set">CURRENT</b> matches <b class="set">RECOMMENDED</b>.<span class="note">1 is the finest grind, 25 is the coarsest.</span></li>
+<li><i>9</i>Press <span class="nw"><kbd>START GRIND</kbd>.</span><span class="note">It beeps at the start and again at the end. Wait for the end beep.</span></li>
+</ol>
+<h3>Tamp or shake</h3>
+<ol class="steps" role="list" start="10">
+<li><i>10</i>Do the one that matches your size:<div class="either"><div><b class="k">6 to 14 oz</b><strong>Don’t tamp.</strong> Just shake the portafilter gently to level the coffee.</div><div><b class="k">16 or 18 oz</b>Push the tamp lever down firmly until it stops, release, and <strong>do it again</strong>. This is tamping: pressing the coffee flat. The bar turns green after two good tamps.</div></div></li>
+</ol>
+<h3>Brew</h3>
+<ol class="steps" role="list" start="11">
+<li><i>11</i>Line up the orange dot on the portafilter with the orange dot on the machine.<svg class="fig" viewBox="0 0 300 176" role="img" aria-label="The orange dot on the portafilter sits directly below the orange dot on the machine" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M62 14h176v34c0 7-5 12-12 12H74c-7 0-12-5-12-12z"/>
+<path d="M88 104h124c5 0 8 3 8 8v6c0 5-3 8-8 8H88c-5 0-8-3-8-8v-6c0-5 3-8 8-8z"/><path d="M94 126l8 26h96l8-26 M138 152v12h24v-12"/>
+<path d="M220 110h52c9 0 14 3 14 8s-5 8-14 8h-54"/>
+<circle cx="112" cy="46" r="6.500" fill="var(--accent)" stroke="none"/><circle cx="112" cy="115" r="6.500" fill="var(--accent)" stroke="none"/>
+<path d="M112 60v38" stroke="var(--accent)" stroke-dasharray="1 7" stroke-width="3"/>
+<text x="130" y="41" text-anchor="start" fill="currentColor" stroke="none" font-size="16">Machine</text><text x="126" y="87" text-anchor="start" fill="currentColor" stroke="none" font-size="16">Dots line up</text></svg></li>
+<li><i>12</i>Turn the portafilter until it reaches the lock arrow.</li>
+<li><i>13</i>Put your mug under the portafilter.<span class="note">Small cup? Use the flip-down tray to raise it. Tall mug, up to 8 inches? Take out the center drip tray.</span></li>
+<li><i>14</i>Press <span class="nw"><kbd>START BREW</kbd>.</span><span class="note">It beeps when it’s done.</span><p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>Never remove the portafilter while it is brewing. It is under pressure.</span></p></li>
+</ol>
+<h3>Steamed milk, if you like</h3>
+<ol class="steps" role="list" start="15">
+<li><i>15</i>Take the whisk out of the milk jug.<span class="note">Steamed Milk is made without it.</span></li>
+<li><i>16</i>Pour milk into the jug.<span class="note">Stay between MIN and MAX. Whole milk froths best. For plant milk, choose a barista-style one.</span></li>
+<li><i>17</i>Dry the bottom of the jug.</li>
+<li><i>18</i>Set the jug on its platform with the steam wand inside.<svg class="fig" viewBox="0 0 300 204" role="img" aria-label="Milk jug with no whisk, on its platform with the steam wand inside the jug" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M56 180h128l10 14H46z"/>
+<path d="M74 70h92l-5 108H79z"/><path d="M74 70l-13-10 M166 92c30-4 34 58-3 56"/>
+<path d="M76.400 118h87.200l-2.800 58H79.200z" fill="var(--milk)" fill-opacity=".22" stroke="none"/><path d="M76.500 118h87"/>
+
+<path d="M138 14v28c0 8-8 12-8 22v74" stroke="var(--accent)" stroke-width="5"/>
+<text x="152" y="34" text-anchor="start" fill="currentColor" stroke="none" font-size="16">Steam wand</text><text x="210" y="190" text-anchor="start" fill="currentColor" stroke="none" font-size="16">Platform</text></svg></li>
+<li><i>19</i>Press <kbd>MILK TYPE</kbd> to choose <b class="set">DAIRY</b> or <b class="set">PLANT-BASED</b>.</li>
+<li><i>20</i>Turn the froth dial to <b class="set">Steamed Milk</b>.</li>
+<li><i>21</i>Press <span class="nw"><kbd>START FROTH</kbd>.</span><span class="note">It beeps when it’s done.</span></li>
+<li><i>22</i>Take the jug off.<p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>The wand and jug can burn.</span></p></li>
+<li><i>23</i><strong>Wipe the wand right away</strong> with a damp cloth.<p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>Careful, it’s hot.</span></p></li>
+<li><i>24</i>Push the wand down with no jug there.<span class="note">It cleans itself with a burst of steam. If the <kbd>PURGE</kbd> light comes on, press <span class="nw"><kbd>PURGE</kbd>.</span></span></li>
+<li><i>25</i>Tap and swirl the jug to pop any big bubbles.</li>
+<li><i>26</i>Pour the milk over the coffee.<span class="note">Never froth milk inside the coffee cup.</span></li>
+</ol>
+<div class="box"><h3>Clean up now</h3><ul class="dots"><li>Remove the portafilter carefully and knock out the grounds.</li><li>Rinse the portafilter and basket.</li><li>If you made milk: hand-wash the milk jug.</li><li>Empty the drip tray if the orange marker is showing.</li></ul></div>
+<div class="fold"><details class="q" open><summary><span>If <b class="set">RINSE</b> shows on the machine</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></summary><div><ol class="count"><li>Remove the portafilter.</li><li>Put a cup of 12 oz or more underneath.</li><li>Press <span class="nw"><kbd>START BREW</kbd>.</span></li><li>Throw the water away. It’s about 8 oz. Careful, it can burn.</li></ol></div></details></div>
+<p>Not quite right?</p><a class="btn" href="#taste">Fix the taste</a>
+</details>
+<details class="view page" id="iced-coffee" data-tab="make" data-steps open>
+<summary><h2>Iced coffee</h2></summary>
+
+<dl class="glance"><div><dt>Basket</dt><dd>Luxe (the biggest)</dd></div><div><dt>Cup size</dt><dd>Room for a cup full of ice plus 6 to 18 oz</dd></div><div><dt>Tamp?</dt><dd>Only for 16 or 18 oz</dd></div></dl>
+<p class="sub">Making hot drinks too? Make the cold ones first.</p>
+<div class="steps-start"></div><h3>Get ready</h3>
+<ol class="steps" role="list" start="1">
+<li><i>1</i>Check the water tank has at least <strong>18 oz</strong> in it.</li>
+<li><i>2</i>Check there are whole beans in the hopper (the bean container on top).<p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>Need to add beans? Unplug the machine first.</span></p></li>
+<li><i>3</i>Put the <strong>Luxe</strong> basket, the biggest one, in the portafilter (the handle that holds the coffee).</li>
+</ol>
+<h3>Grind</h3>
+<ol class="steps" role="list" start="4">
+<li><i>4</i>Set the portafilter level in the grinding cradle (the holder where the ground coffee drops in).</li>
+<li><i>5</i><strong>Let go of it.</strong><span class="note">The machine is weighing it.</span></li>
+<li><i>6</i>Turn the center dial to <b class="set">OVER ICE</b>.</li>
+<li><i>7</i>Press <kbd>SIZE</kbd> to choose from 6 to 18 oz.</li>
+<li><i>8</i>Turn the grind dial until <b class="set">CURRENT</b> matches <b class="set">RECOMMENDED</b>.<span class="note">1 is the finest grind, 25 is the coarsest.</span></li>
+<li><i>9</i>Press <span class="nw"><kbd>START GRIND</kbd>.</span><span class="note">It beeps at the start and again at the end. Wait for the end beep.</span></li>
+</ol>
+<h3>Tamp or shake</h3>
+<ol class="steps" role="list" start="10">
+<li><i>10</i>Do the one that matches your size:<div class="either"><div><b class="k">6 to 14 oz</b><strong>Don’t tamp.</strong> Just shake the portafilter gently to level the coffee.</div><div><b class="k">16 or 18 oz</b>Push the tamp lever down firmly until it stops, release, and <strong>do it again</strong>. This is tamping: pressing the coffee flat. The bar turns green after two good tamps.</div></div></li>
+</ol>
+<h3>Brew</h3>
+<ol class="steps" role="list" start="11">
+<li><i>11</i>Line up the orange dot on the portafilter with the orange dot on the machine.<svg class="fig" viewBox="0 0 300 176" role="img" aria-label="The orange dot on the portafilter sits directly below the orange dot on the machine" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M62 14h176v34c0 7-5 12-12 12H74c-7 0-12-5-12-12z"/>
+<path d="M88 104h124c5 0 8 3 8 8v6c0 5-3 8-8 8H88c-5 0-8-3-8-8v-6c0-5 3-8 8-8z"/><path d="M94 126l8 26h96l8-26 M138 152v12h24v-12"/>
+<path d="M220 110h52c9 0 14 3 14 8s-5 8-14 8h-54"/>
+<circle cx="112" cy="46" r="6.500" fill="var(--accent)" stroke="none"/><circle cx="112" cy="115" r="6.500" fill="var(--accent)" stroke="none"/>
+<path d="M112 60v38" stroke="var(--accent)" stroke-dasharray="1 7" stroke-width="3"/>
+<text x="130" y="41" text-anchor="start" fill="currentColor" stroke="none" font-size="16">Machine</text><text x="126" y="87" text-anchor="start" fill="currentColor" stroke="none" font-size="16">Dots line up</text></svg></li>
+<li><i>12</i>Turn the portafilter until it reaches the lock arrow.</li>
+<li><i>13</i>Fill your cup with ice.<span class="note">The ice goes in <strong>before</strong> you brew.</span></li>
+<li><i>14</i>Put the cup of ice under the portafilter.<span class="note">Small cup? Use the flip-down tray to raise it. Tall mug, up to 8 inches? Take out the center drip tray.</span></li>
+<li><i>15</i>Press <span class="nw"><kbd>START BREW</kbd>.</span><span class="note">It beeps when it’s done.</span><p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>Never remove the portafilter while it is brewing. It is under pressure.</span></p></li>
+</ol>
+<div class="box"><h3>Clean up now</h3><ul class="dots"><li>Remove the portafilter carefully and knock out the grounds.</li><li>Rinse the portafilter and basket.</li><li>Empty the drip tray if the orange marker is showing.</li></ul></div>
+<div class="fold"><details class="q" open><summary><span>If <b class="set">RINSE</b> shows on the machine</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></summary><div><ol class="count"><li>Remove the portafilter.</li><li>Put a cup of 12 oz or more underneath.</li><li>Press <span class="nw"><kbd>START BREW</kbd>.</span></li><li>Throw the water away. It’s about 8 oz. Careful, it can burn.</li></ol></div></details></div>
+<p>Not quite right?</p><a class="btn" href="#taste">Fix the taste</a>
+</details>
+<details class="view page" id="cold-brew" data-tab="make" data-steps open>
+<summary><h2>Cold brew</h2></summary>
+
+<dl class="glance"><div><dt>Basket</dt><dd>Luxe (the biggest)</dd></div><div><dt>Cup size</dt><dd>Room for a cup full of ice plus 6 to 18 oz</dd></div><div><dt>Tamp?</dt><dd>Only for 16 or 18 oz</dd></div></dl>
+<p class="sub">Making hot drinks too? Make the cold ones first.</p>
+<div class="steps-start"></div><h3>Get ready</h3>
+<ol class="steps" role="list" start="1">
+<li><i>1</i>Check the water tank has at least <strong>18 oz</strong> in it.</li>
+<li><i>2</i>Check there are whole beans in the hopper (the bean container on top).<p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>Need to add beans? Unplug the machine first.</span></p></li>
+<li><i>3</i>Put the <strong>Luxe</strong> basket, the biggest one, in the portafilter (the handle that holds the coffee).</li>
+</ol>
+<h3>Grind</h3>
+<ol class="steps" role="list" start="4">
+<li><i>4</i>Set the portafilter level in the grinding cradle (the holder where the ground coffee drops in).</li>
+<li><i>5</i><strong>Let go of it.</strong><span class="note">The machine is weighing it.</span></li>
+<li><i>6</i>Turn the center dial to <b class="set">COLD BREW</b>.</li>
+<li><i>7</i>Press <kbd>SIZE</kbd> to choose from 6 to 18 oz.</li>
+<li><i>8</i>Turn the grind dial until <b class="set">CURRENT</b> matches <b class="set">RECOMMENDED</b>.<span class="note">1 is the finest grind, 25 is the coarsest.</span></li>
+<li><i>9</i>Press <span class="nw"><kbd>START GRIND</kbd>.</span><span class="note">It beeps at the start and again at the end. Wait for the end beep.</span></li>
+</ol>
+<h3>Tamp or shake</h3>
+<ol class="steps" role="list" start="10">
+<li><i>10</i>Do the one that matches your size:<div class="either"><div><b class="k">6 to 14 oz</b><strong>Don’t tamp.</strong> Just shake the portafilter gently to level the coffee.</div><div><b class="k">16 or 18 oz</b>Push the tamp lever down firmly until it stops, release, and <strong>do it again</strong>. This is tamping: pressing the coffee flat. The bar turns green after two good tamps.</div></div></li>
+</ol>
+<h3>Brew</h3>
+<ol class="steps" role="list" start="11">
+<li><i>11</i>Line up the orange dot on the portafilter with the orange dot on the machine.<svg class="fig" viewBox="0 0 300 176" role="img" aria-label="The orange dot on the portafilter sits directly below the orange dot on the machine" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M62 14h176v34c0 7-5 12-12 12H74c-7 0-12-5-12-12z"/>
+<path d="M88 104h124c5 0 8 3 8 8v6c0 5-3 8-8 8H88c-5 0-8-3-8-8v-6c0-5 3-8 8-8z"/><path d="M94 126l8 26h96l8-26 M138 152v12h24v-12"/>
+<path d="M220 110h52c9 0 14 3 14 8s-5 8-14 8h-54"/>
+<circle cx="112" cy="46" r="6.500" fill="var(--accent)" stroke="none"/><circle cx="112" cy="115" r="6.500" fill="var(--accent)" stroke="none"/>
+<path d="M112 60v38" stroke="var(--accent)" stroke-dasharray="1 7" stroke-width="3"/>
+<text x="130" y="41" text-anchor="start" fill="currentColor" stroke="none" font-size="16">Machine</text><text x="126" y="87" text-anchor="start" fill="currentColor" stroke="none" font-size="16">Dots line up</text></svg></li>
+<li><i>12</i>Turn the portafilter until it reaches the lock arrow.</li>
+<li><i>13</i>Fill your cup with ice.<span class="note">The ice goes in <strong>before</strong> you brew.</span></li>
+<li><i>14</i>Put the cup of ice under the portafilter.<span class="note">Small cup? Use the flip-down tray to raise it. Tall mug, up to 8 inches? Take out the center drip tray.</span></li>
+<li><i>15</i>Press <span class="nw"><kbd>START BREW</kbd>.</span><span class="note">It beeps when it’s done.</span><p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>Never remove the portafilter while it is brewing. It is under pressure.</span></p></li>
+</ol>
+<div class="box"><h3>Clean up now</h3><ul class="dots"><li>Remove the portafilter carefully and knock out the grounds.</li><li>Rinse the portafilter and basket.</li><li>Empty the drip tray if the orange marker is showing.</li></ul></div>
+<div class="fold"><details class="q" open><summary><span>If <b class="set">RINSE</b> shows on the machine</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></summary><div><ol class="count"><li>Remove the portafilter.</li><li>Put a cup of 12 oz or more underneath.</li><li>Press <span class="nw"><kbd>START BREW</kbd>.</span></li><li>Throw the water away. It’s about 8 oz. Careful, it can burn.</li></ol></div></details></div>
+<p>Not quite right?</p><a class="btn" href="#taste">Fix the taste</a>
+</details>
+<details class="view page" id="iced-latte" data-tab="make" data-steps open>
+<summary><h2>Iced latte</h2></summary>
+
+<dl class="glance"><div><dt>Basket</dt><dd>Double</dd></div><div><dt>Cup size</dt><dd>A small cup to brew in, and a tall glass</dd></div><div><dt>Tamp?</dt><dd>Yes, twice</dd></div></dl>
+<p class="sub">This is a home recipe, not one from Ninja.</p><p class="sub">Making hot drinks too? Make the cold ones first.</p>
+<div class="steps-start"></div><h3>Get ready</h3>
+<ol class="steps" role="list" start="1">
+<li><i>1</i>Check the water in the tank is above the <strong>MIN</strong> line.</li>
+<li><i>2</i>Check there are whole beans in the hopper (the bean container on top).<p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>Need to add beans? Unplug the machine first.</span></p></li>
+<li><i>3</i>Put the <strong>Double</strong> basket in the portafilter (the handle that holds the coffee).</li>
+</ol>
+<h3>Grind</h3>
+<ol class="steps" role="list" start="4">
+<li><i>4</i>Set the portafilter level in the grinding cradle (the holder where the ground coffee drops in).</li>
+<li><i>5</i><strong>Let go of it.</strong><span class="note">The machine is weighing it.</span></li>
+<li><i>6</i>Turn the center dial to <b class="set">Double espresso</b> (1.5 oz).<span class="note">If the size is different, press <kbd>SIZE</kbd> to change it.</span></li>
+<li><i>7</i>Turn the grind dial until <b class="set">CURRENT</b> matches <b class="set">RECOMMENDED</b>.<span class="note">1 is the finest grind, 25 is the coarsest.</span></li>
+<li><i>8</i>Press <span class="nw"><kbd>START GRIND</kbd>.</span><span class="note">It beeps at the start and again at the end. Wait for the end beep.</span></li>
+</ol>
+<h3>Tamp</h3>
+<ol class="steps" role="list" start="9">
+<li><i>9</i>Push the tamp lever down firmly until it stops, then release.<span class="note">This is tamping: pressing the coffee flat.</span></li>
+<li><i>10</i>Push it down and release <strong>once more</strong>.<span class="note">The bar turns green after two good tamps.</span></li>
+</ol>
+<h3>Brew</h3>
+<ol class="steps" role="list" start="11">
+<li><i>11</i>Line up the orange dot on the portafilter with the orange dot on the machine.<svg class="fig" viewBox="0 0 300 176" role="img" aria-label="The orange dot on the portafilter sits directly below the orange dot on the machine" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M62 14h176v34c0 7-5 12-12 12H74c-7 0-12-5-12-12z"/>
+<path d="M88 104h124c5 0 8 3 8 8v6c0 5-3 8-8 8H88c-5 0-8-3-8-8v-6c0-5 3-8 8-8z"/><path d="M94 126l8 26h96l8-26 M138 152v12h24v-12"/>
+<path d="M220 110h52c9 0 14 3 14 8s-5 8-14 8h-54"/>
+<circle cx="112" cy="46" r="6.500" fill="var(--accent)" stroke="none"/><circle cx="112" cy="115" r="6.500" fill="var(--accent)" stroke="none"/>
+<path d="M112 60v38" stroke="var(--accent)" stroke-dasharray="1 7" stroke-width="3"/>
+<text x="130" y="41" text-anchor="start" fill="currentColor" stroke="none" font-size="16">Machine</text><text x="126" y="87" text-anchor="start" fill="currentColor" stroke="none" font-size="16">Dots line up</text></svg></li>
+<li><i>12</i>Turn the portafilter until it reaches the lock arrow.</li>
+<li><i>13</i>Put a small cup under the portafilter.<span class="note">Small cup? Use the flip-down tray to raise it. Tall mug, up to 8 inches? Take out the center drip tray.</span></li>
+<li><i>14</i>Press <span class="nw"><kbd>START BREW</kbd>.</span><span class="note">It beeps when it’s done. A good shot pours slowly and steadily, with a caramel-colored layer (crema) on top.</span><p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>Never remove the portafilter while it is brewing. It is under pressure.</span></p></li>
+</ol>
+<h3>Put it together</h3>
+<ol class="steps" role="list" start="15">
+<li><i>15</i>Fill a tall glass with ice.</li>
+<li><i>16</i>Pour in cold milk.<span class="note">Leave room for the 1.5 oz of espresso, and for foam if you want it.</span></li>
+<li><i>17</i>Pour the espresso over the ice and milk.</li>
+</ol>
+<h3>Cold foam, if you like</h3>
+<ol class="steps" role="list" start="18">
+<li><i>18</i>Make sure the whisk is in the milk jug.</li>
+<li><i>19</i>Pour milk into the jug.<span class="note">Stay between MIN and MAX. Whole milk froths best. For plant milk, choose a barista-style one.</span></li>
+<li><i>20</i>Dry the bottom of the jug.</li>
+<li><i>21</i>Set the jug on its platform with the steam wand inside.<svg class="fig" viewBox="0 0 300 204" role="img" aria-label="Milk jug on its platform, whisk at the bottom, with the steam wand inside the jug" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M56 180h128l10 14H46z"/>
+<path d="M74 70h92l-5 108H79z"/><path d="M74 70l-13-10 M166 92c30-4 34 58-3 56"/>
+<path d="M76.400 118h87.200l-2.800 58H79.200z" fill="var(--milk)" fill-opacity=".22" stroke="none"/><path d="M76.500 118h87"/>
+<ellipse cx="114" cy="168" rx="19" ry="5"/><path d="M95 168c4-15 34-15 38 0 M114 156v12"/>
+<path d="M138 14v28c0 8-8 12-8 22v74" stroke="var(--accent)" stroke-width="5"/>
+<text x="152" y="34" text-anchor="start" fill="currentColor" stroke="none" font-size="16">Steam wand</text><text x="210" y="190" text-anchor="start" fill="currentColor" stroke="none" font-size="16">Platform</text></svg></li>
+<li><i>22</i>Press <kbd>MILK TYPE</kbd> to choose <b class="set">DAIRY</b> or <b class="set">PLANT-BASED</b>.</li>
+<li><i>23</i>Turn the froth dial to <b class="set">Cold Foam</b> (the snowflake).</li>
+<li><i>24</i>Press <span class="nw"><kbd>START FROTH</kbd>.</span><span class="note">It beeps when it’s done.</span></li>
+<li><i>25</i>Take the jug off.<p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>The wand and jug can burn.</span></p></li>
+<li><i>26</i><strong>Wipe the wand right away</strong> with a damp cloth.<p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>Careful, it’s hot.</span></p></li>
+<li><i>27</i>Push the wand down with no jug there.<span class="note">It cleans itself with a burst of steam. If the <kbd>PURGE</kbd> light comes on, press <span class="nw"><kbd>PURGE</kbd>.</span></span></li>
+<li><i>28</i>Tap and swirl the jug to pop any big bubbles.</li>
+<li><i>29</i>Pour the foam on top of your drink.<span class="note">Never froth milk inside the coffee cup.</span></li>
+</ol>
+<div class="box"><h3>Clean up now</h3><ul class="dots"><li>Remove the portafilter carefully and knock out the grounds.</li><li>Rinse the portafilter and basket.</li><li>If you made foam: hand-wash the milk jug and rinse the whisk.</li><li>Empty the drip tray if the orange marker is showing.</li></ul></div>
+<div class="fold"><details class="q" open><summary><span>If <b class="set">RINSE</b> shows on the machine</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></summary><div><ol class="count"><li>Remove the portafilter.</li><li>Put a cup of 12 oz or more underneath.</li><li>Press <span class="nw"><kbd>START BREW</kbd>.</span></li><li>Throw the water away. It’s about 8 oz. Careful, it can burn.</li></ol></div></details></div>
+<p>Not quite right?</p><a class="btn" href="#taste">Fix the taste</a>
+</details>
+<details class="view page" id="hot-water" data-tab="make" data-steps open>
+<summary><h2>Hot water for tea</h2></summary>
+
+<dl class="glance"><div><dt>Basket</dt><dd>None</dd></div><div><dt>Cup size</dt><dd>Bigger than 8 oz</dd></div><div><dt>Tamp?</dt><dd>No</dd></div></dl>
+
+<div class="steps-start"></div><h3>Get ready</h3>
+<ol class="steps" role="list" start="1">
+<li><i>1</i>Check the water in the tank is above the <strong>MIN</strong> line.</li>
+<li><i>2</i>Set your cup in the center of the highest shelf.</li>
+</ol>
+<h3>Pour</h3>
+<ol class="steps" role="list" start="3">
+<li><i>3</i>Press <span class="nw"><kbd>HOT WATER</kbd>.</span></li>
+<li><i>4</i>Turn the center dial to <b class="set">Low</b>, <b class="set">Medium</b> or <b class="set">High</b>.</li>
+<li><i>5</i>Press <span class="nw"><kbd>START BREW</kbd>.</span><span class="note">It gives 8 oz. To stop early, press <kbd>START BREW</kbd> again.</span><p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>The water can burn.</span></p></li>
+</ol>
+<div class="box"><h3>Clean up now</h3><ul class="dots"><li>Empty the drip tray if the orange marker is showing.</li></ul></div>
+
+</details>
+<section class="view" id="clean">
+<h1>Keep it clean</h1>
+<ul class="menu"><li><a class="row" href="#after"><span><b>After each drink</b><small>Takes a minute</small><small class="status" data-status="after"></small></span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li><a class="row" href="#daily"><span><b>Daily</b><small>A quick tidy</small><small class="status" data-status="daily"></small></span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li><a class="row" href="#weekly"><span><b>Weekly</b><small>Every 7 days</small><small class="status" data-status="weekly"></small></span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li><a class="row" href="#monthly"><span><b>Monthly</b><small>Every 30 days</small><small class="status" data-status="monthly"></small></span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li><a class="row" href="#light"><span><b>When a light comes on</b><small>CLEAN or DESCALE</small></span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li><a class="row" href="#filter"><span><b>Every 2 months</b><small>Only if a water filter is fitted</small><small class="status" data-status="filter"></small></span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a></li></ul>
+<h3>Step by step</h3>
+<ul class="menu"><li><a class="row" href="#cycle"><span><b>Clean cycle</b><small>For the CLEAN light, about 6 minutes</small><small class="status" data-status="cycle"></small></span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li><a class="row" href="#descale"><span><b>Descale</b><small>For the DESCALE light, about 90 minutes</small><small class="status" data-status="descale"></small></span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li><a class="row" href="#grinder"><span><b>Clean the grinder</b><small>Weekly, with a dry brush</small></span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li><a class="row" href="#wash"><span><b>What can go in the dishwasher</b><small>And what must never get wet</small></span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a></li></ul>
+</section>
+<details class="view page" id="after" data-tab="clean" open>
+<summary><h2>After each drink</h2></summary>
+<p class="sub">Takes a minute</p>
+<ul class="check" data-list="after" data-fresh><li data-k="knock"><span class="t">Remove the portafilter (the handle that holds the coffee) carefully and knock out the grounds.</span></li>
+<li data-k="rinse"><span class="t">Rinse the portafilter and basket.</span></li>
+<li data-k="wand"><span class="t"><strong>After milk:</strong> wipe the wand, then push it down to purge (clean itself with steam).</span><div class="more"><p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>The wand is hot.</span></p></div></li>
+<li data-k="jug"><span class="t"><strong>After milk:</strong> hand-wash the milk jug.</span></li>
+<li data-k="whisk"><span class="t"><strong>After milk:</strong> rinse the whisk.</span></li>
+<li data-k="tray"><span class="t">Empty the drip tray if the orange marker is showing.</span></li></ul><div class="done" data-done="after" data-name="After each drink"></div>
+</details>
+<details class="view page" id="daily" data-tab="clean" open>
+<summary><h2>Daily</h2></summary>
+<p class="sub">A quick tidy</p>
+<ul class="check" data-list="daily" data-fresh><li data-k="tray"><span class="t">Empty and rinse the drip tray. <span class="habit">Good habit</span></span></li>
+<li data-k="wipe"><span class="t">Wipe the center tray and the outside of the machine. <span class="habit">Good habit</span></span></li>
+<li data-k="water"><span class="t">Put fresh water in the tank. <span class="habit">Good habit</span></span></li>
+<li data-k="cradle"><span class="t">Brush loose grounds out of the grinding cradle (the holder where the ground coffee drops in). <span class="habit">Good habit</span></span><div class="more"><p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>Unplug the machine first.</span></p></div></li></ul><div class="done" data-done="daily" data-name="Daily"></div>
+</details>
+<details class="view page" id="weekly" data-tab="clean" open>
+<summary><h2>Weekly</h2></summary>
+<p class="sub">Every 7 days</p>
+<ul class="check" data-list="weekly"><li data-k="group"><span class="t">Rinse the group head (the part the portafilter locks into).</span><div class="more"><span class="note">Run a double espresso with water only and no coffee. Every one to two weeks is fine for this one.</span><p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>Never remove the portafilter while it is brewing. It is under pressure. The group head and water can burn.</span></p></div></li>
+<li data-k="grinder"><span class="t">Clean the grinder.</span><div class="more"><span class="note">At least weekly if you use it every day. Do it more often with dark, oily or decaf beans.</span><a class="btn" href="#grinder">Grinder steps</a></div></li>
+<li data-k="tray"><span class="t">Wash the drip tray and orange marker with warm soapy water.</span></li>
+<li data-k="tank"><span class="t">Wash the water tank and dry it fully. <span class="habit">Good habit</span></span></li></ul><div class="done" data-done="weekly" data-name="Weekly"></div>
+</details>
+<details class="view page" id="monthly" data-tab="clean" open>
+<summary><h2>Monthly</h2></summary>
+<p class="sub">Once a month is a good habit. The jobs themselves come from Ninja.</p>
+<ul class="check" data-list="monthly"><li data-k="wand"><span class="t">Clear the tip of the steam wand with the needle hidden in the brush cap, then press <span class="nw"><kbd>PURGE</kbd>.</span></span><div class="more"><span class="note">For a deeper clean, the wrench on the brush removes the tip.</span><p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>The wand can burn. Let it cool first.</span></p></div></li>
+<li data-k="hopper"><span class="t">Wipe out the hopper (the bean container on top).</span><div class="more"><span class="note">If you wash it, it must be completely dry before it goes back.</span><p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>Unplug first. Never put water in the hopper while it is on the machine.</span></p></div></li>
+<li data-k="chute"><span class="t">Remove the cover from the chute (the opening the ground coffee comes out of) and brush the tamper face (the flat part that presses the coffee).</span><div class="more"><p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>Unplug the machine first.</span></p></div></li>
+<li data-k="screen"><span class="t"><strong>Only if coffee is slow or tastes off:</strong> clean the metal screen.</span><div class="more"><ol class="count"><li>Turn the machine off, unplug it and let it cool.</li><li>Remove the center screw above where the portafilter goes, with a Phillips screwdriver.</li><li>Wash the metal screen with soap and water.</li><li>Put it back.</li></ol></div></li></ul><div class="done" data-done="monthly" data-name="Monthly"></div>
+</details>
+<details class="view page" id="light" data-tab="clean" open>
+<summary><h2>When a light comes on</h2></summary>
+<h3><kbd>CLEAN</kbd> light</h3><p>Run the clean cycle with a cleaning tablet. It takes about 6 minutes.</p>
+<a class="btn" href="#cycle">Clean cycle steps</a><div class="done" data-done="cycle" data-name="clean cycle"></div>
+<h3><kbd>DESCALE</kbd> light</h3><p>Descale the machine. It takes about 90 minutes.</p>
+<a class="btn" href="#descale">Descale steps</a><div class="done" data-done="descale" data-name="descale"></div>
+</details>
+<details class="view page" id="filter" data-tab="clean" open>
+<summary><h2>Every 2 months</h2></summary>
+<p class="sub">Skip this if your water tank has no filter in it.</p>
+<ul class="check" data-list="filter"><li data-k="soak"><span class="t">Soak the new filter for 5 minutes.</span></li>
+<li data-k="rinse"><span class="t">Rinse it for 60 seconds.</span></li>
+<li data-k="fit"><span class="t">Fit it in the machine.</span></li>
+<li data-k="date"><span class="t">Set the date dial 2 months ahead.</span></li></ul><div class="done" data-done="filter" data-name="Every 2 months"></div>
+</details>
+<details class="view page" id="cycle" data-tab="clean" data-steps open>
+<summary><h2>Clean cycle</h2></summary>
+<p class="sub">For the CLEAN light, about 6 minutes</p>
+<div class="box"><h3>You need</h3><ul class="dots"><li>1 cleaning tablet</li><li>The cleaning disc</li><li>The Double basket</li></ul></div><p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>Stay nearby. Don’t leave the machine running unattended.</span></p>
+<div class="steps-start"></div><h3>Set it up</h3>
+<ol class="steps" role="list" start="1">
+<li><i>1</i>Empty the drip tray and put it back.</li>
+<li><i>2</i>Fill the water tank to <strong>MAX</strong>.</li>
+<li><i>3</i>Put the <strong>Double</strong> basket in the portafilter (the handle that holds the coffee).</li>
+<li><i>4</i>Put the cleaning disc on the basket, <strong>handle up</strong>.<svg class="fig" viewBox="0 0 300 176" role="img" aria-label="Cleaning disc lying on the basket with its handle pointing up and a tablet in the center" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M66 100h118 M74 100l8 48h86l8-48"/><path d="M60 110h12 M178 110h96c8 0 12 3 12 7s-4 7-12 7h-94"/>
+<path d="M70 92h110" stroke-width="7" stroke="var(--accent)"/>
+<path d="M98 88V62c0-9 6-14 14-14h26c8 0 14 5 14 14v26" stroke="var(--accent)" stroke-width="3"/>
+<path d="M114 85v-7c0-3 3-5 6-5h10c3 0 6 2 6 5v7z" fill="var(--ink)" stroke="none"/>
+<text x="125" y="34" text-anchor="middle" fill="currentColor" stroke="none" font-size="16">Handle up</text><text x="196" y="78" text-anchor="start" fill="currentColor" stroke="none" font-size="16">Tablet</text><path d="M190 73l-48 6" stroke="var(--muted)" stroke-width="1.500"/><text x="125" y="132" text-anchor="middle" fill="currentColor" stroke="none" font-size="16">Basket</text></svg></li>
+<li><i>5</i>Put <strong>1</strong> cleaning tablet in the center of the disc.</li>
+<li><i>6</i>Lock in the portafilter.<span class="note">Line up the orange dots, then turn until it reaches the lock arrow.</span></li>
+</ol>
+<h3>Run it</h3>
+<ol class="steps" role="list" start="7">
+<li><i>7</i>Press <span class="nw"><kbd>CLEAN</kbd>,</span> then press the center dial.<p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>Never remove the portafilter while it is running. It is under pressure.</span></p></li>
+<li><i>8</i>Wait for the beep.<span class="note">Water draining into the tray is normal.</span></li>
+</ol>
+<h3>Wash up</h3>
+<ol class="steps" role="list" start="9">
+<li><i>9</i>Carefully remove the portafilter and drip tray. Wash them with warm soapy water and rinse well.<p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>They may hold hot water.</span></p></li>
+</ol><div class="done" data-done="cycle" data-name="Clean cycle"></div>
+</details>
+<details class="view page" id="descale" data-tab="clean" data-steps open>
+<summary><h2>Descale</h2></summary>
+<p class="sub">For the DESCALE light, about 90 minutes</p><p>Descaling clears out the minerals that water leaves behind.</p>
+<div class="box"><h3>You need</h3><ul class="dots"><li>1 packet of Ninja descale powder <strong>or</strong> 16 oz of white vinegar</li><li>A container to mix in</li><li>The Double basket</li><li>The milk jug</li><li>An empty cup of 18 oz or more</li></ul></div><p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>Stay nearby. Don’t leave the machine running unattended.</span></p>
+<div class="steps-start"></div><h3>Set it up</h3>
+<ol class="steps" role="list" start="1">
+<li><i>1</i>Remove the water filter if one is fitted. Empty the drip tray and put it back.</li>
+<li><i>2</i>Fill the tank with <strong>one</strong> of these:<div class="either"><div><b class="k">Descale powder</b>Mix 1 packet of Ninja descale powder into <strong>37 fl oz</strong> of water in a separate container. Then pour it into the tank.</div><div><b class="k">White vinegar</b>Pour <strong>16 oz</strong> of white vinegar into the tank. Then add water up to the <strong>DESCALE</strong> line.</div></div><p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>Use one or the other, never both.</span></p></li>
+<li><i>3</i>Put the <strong>Double</strong> basket in the portafilter (the handle that holds the coffee) and lock it in. <strong>No cleaning disc.</strong></li>
+<li><i>4</i>Put the milk jug <strong>on</strong> its platform with the wand inside.<svg class="fig" viewBox="0 0 300 204" role="img" aria-label="Empty milk jug on its platform with the steam wand inside the jug" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M56 180h128l10 14H46z"/>
+<path d="M74 70h92l-5 108H79z"/><path d="M74 70l-13-10 M166 92c30-4 34 58-3 56"/>
+
+
+<path d="M138 14v28c0 8-8 12-8 22v84" stroke="var(--accent)" stroke-width="5"/>
+<text x="152" y="34" text-anchor="start" fill="currentColor" stroke="none" font-size="16">Steam wand</text><text x="210" y="190" text-anchor="start" fill="currentColor" stroke="none" font-size="16">Platform</text></svg></li>
+<li><i>5</i>Put an empty cup of <strong>18 oz or more</strong> under the portafilter.<span class="note">If it doesn’t fit, remove the center tray.</span></li>
+</ol>
+<h3>Run it</h3>
+<ol class="steps" role="list" start="6">
+<li><i>6</i>Press <span class="nw"><kbd>DESCALE</kbd>,</span> then press the center dial.<span class="note">The screen counts down.</span><p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>Never remove the portafilter while it is running. It is under pressure.</span></p></li>
+<li><i>7</i>After the beep, carefully empty and wash the portafilter, tray and jug.<p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>The drained water can burn.</span></p></li>
+</ol>
+<h3>Rinse it out</h3>
+<ol class="steps" role="list" start="8">
+<li><i>8</i>Rinse the tank. <span class="habit">Good habit</span> Then fill it to <strong>MAX</strong> with fresh water.</li>
+<li><i>9</i>Put the tray and portafilter back. <strong>Leave the jug off.</strong></li>
+<li><i>10</i>With a large cup underneath and <strong>no coffee</strong>, brew a 12 oz <b class="set">CLASSIC</b>. Throw it away.<span class="note">Turn the center dial to <b class="set">CLASSIC</b>, press <kbd>SIZE</kbd> to get to 12 oz, then press <span class="nw"><kbd>START BREW</kbd>.</span></span><p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>Never remove the portafilter while it is brewing. It is under pressure. The water can burn.</span></p></li>
+<li><i>11</i>With the jug <strong>still off</strong>, press <span class="nw"><kbd>PURGE</kbd>.</span></li>
+</ol><div class="done" data-done="descale" data-name="Descale"></div>
+</details>
+<details class="view page" id="grinder" data-tab="clean" data-steps open>
+<summary><h2>Clean the grinder</h2></summary>
+<p class="sub">Weekly, with a dry brush</p>
+<div class="box"><h3>You need</h3><ul class="dots"><li>The brush from the side storage</li></ul></div>
+<div class="steps-start"></div><h3>Empty it</h3>
+<ol class="steps" role="list" start="1">
+<li><i>1</i>Empty the hopper (the bean container on top).</li>
+<li><i>2</i>Set the grind to <strong>25</strong>. With the portafilter in the cradle, hold <kbd>START GRIND</kbd> for about 10 seconds.</li>
+<li><i>3</i>Turn the machine off and <strong>unplug it</strong>.<p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>Don’t skip this. It must be unplugged for the next steps.</span></p></li>
+</ol>
+<h3>Take it apart</h3>
+<ol class="steps" role="list" start="4">
+<li><i>4</i>Lift the hopper handle, turn it counterclockwise, and remove the hopper.</li>
+<li><i>5</i>Turn the upper burr (the metal grinding ring) counterclockwise until the orange arrow meets <b class="set">ALIGN</b>. Lift it out.</li>
+</ol>
+<h3>Brush and rebuild</h3>
+<ol class="steps" role="list" start="6">
+<li><i>6</i>Brush that burr, the burr in the machine, and the cradle.<p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>Dry brush only, never water. If water gets in, call Ninja: <a href="tel:+18776465288">1-877-646-5288</a>.</span></p></li>
+<li><i>7</i>Put everything back. Turn the hopper clockwise to lock it. Set the grind back to <b class="set">RECOMMENDED</b>.</li>
+</ol><p><a class="btn" href="#weekly">Back to the weekly list</a></p>
+</details>
+<details class="view page" id="wash" data-tab="clean" open>
+<summary><h2>What can go in the dishwasher</h2></summary>
+<h3>Dishwasher is fine</h3><ul class="dots"><li>Whisk</li><li>Cleaning disc</li><li>Water tank</li><li>Bean hopper</li><li>Drip tray parts</li></ul>
+<h3>Hand-wash only</h3><ul class="dots"><li>Milk jug</li><li>Portafilter</li><li>All baskets</li><li>Brush</li><li>Flip-down cup tray</li></ul>
+<h3>Never get these wet</h3><ul class="dots"><li>Grinder burrs (the metal grinding rings)</li><li>Machine body</li><li>Cord</li><li>Plug</li></ul>
+</details>
+<section class="view" id="fix">
+<h1>What’s wrong?</h1>
+<h3>Problems</h3>
+<details class="q" open><summary><span>It won’t turn on</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></summary><div><ol class="count"><li>Check the outlet.</li><li>Press <span class="nw"><kbd>POWER</kbd>.</span> It turns itself off after 20 minutes, so it may just be asleep.</li></ol></div></details>
+<details class="q" open><summary><span>No water comes out</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></summary><div><ol class="count"><li>Fill the tank and seat it firmly again.</li><li>Let the machine warm up.</li><li>Use a coarser grind (a higher number).</li><li><a href="#descale">Descale</a> if the <kbd>DESCALE</kbd> light is on.</li></ol></div></details>
+<details class="q" open><summary><span>Espresso drips out slowly</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></summary><div><ol class="count"><li>The grind is too fine or the basket is clogged. Match <b class="set">CURRENT</b> to <b class="set">RECOMMENDED</b>.</li><li>Clean the basket.</li><li><a href="#descale">Descale</a> if it’s due.</li></ol></div></details>
+<details class="q" open><summary><span>Espresso gushes out fast</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></summary><div><ol class="count"><li>The grind is too coarse or the tamp too light. Match <b class="set">CURRENT</b> to <b class="set">RECOMMENDED</b>.</li><li>Tamp twice, firmly.</li></ol></div></details>
+<details class="q" open><summary><span>Little or no crema (the caramel layer on top)</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></summary><div><ol class="count"><li>Use fresher beans.</li><li>Tamp more firmly.</li><li>Clean the basket.</li></ol></div></details>
+<details class="q" open><summary><span>It leaks around the portafilter (the handle that holds the coffee)</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></summary><div><ol class="count"><li>Clean the rim of the basket.</li><li>Line up the orange dots and turn it all the way.</li><li>Still leaking? The rubber seal may be worn.</li></ol></div></details>
+<details class="q" open><summary><span>There’s water under the machine</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></summary><div><ol class="count"><li>Empty the drip tray.</li><li>Take the water tank off and seat it again.</li></ol></div></details>
+<details class="q" open><summary><span>No coffee grounds come out</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></summary><div><ol class="count"><li>Check there are beans in the hopper (the bean container on top).</li><li>Reseat the hopper and the portafilter (the handle that holds the coffee).</li><li>Unplug, then brush out the grinding cradle (the holder where the ground coffee drops in).</li></ol></div></details>
+<details class="q" open><summary><span>The grinder is jammed</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></summary><div><ol class="count"><li>Empty the hopper (the bean container on top).</li><li>Set the grind to 25.</li><li>Hold <span class="nw"><kbd>START GRIND</kbd>.</span></li><li>Unplug, then brush the chute (the opening the ground coffee comes out of).</li></ol></div></details>
+<details class="q" open><summary><span><b class="set">ADD BEANS</b> stays on with beans in</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></summary><div><ol class="count"><li>Unplug the machine.</li><li>Push the beans down.</li></ol></div></details>
+<details class="q" open><summary><span>Weak foam or cool milk</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></summary><div><ol class="count"><li>Check the froth setting. Cold Foam is never hot.</li><li>Clear the wand tip with the needle in the brush cap. Let the wand cool first.</li><li>Raise the froth temperature: it’s <code>h06</code> in <a href="#settings">Settings</a>.</li></ol></div></details>
+<details class="q" open><summary><span><b class="set">TAMP</b> keeps flashing</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></summary><div><p>Move the tamp lever all the way up.</p></div></details>
+<details class="q" open><summary><span>The used coffee (the puck) is wet</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></summary><div><ol class="count"><li>This is often normal on quad shots.</li><li>Otherwise, match <b class="set">CURRENT</b> to <b class="set">RECOMMENDED</b> and tamp twice.</li></ol></div></details>
+<details class="q" open><summary><span>The drink won’t change after grinding</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></summary><div><ol class="count"><li>Empty the grounds.</li><li>Turn the machine off and on.</li><li>Choose your drink again.</li></ol></div></details>
+<details class="q" open><summary><span>The screen shows <code>Er</code> and a number</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></summary><div><p>Call Ninja: <a href="tel:+18776465288">1-877-646-5288</a>.</p></div></details>
+<h3>Lights and messages</h3>
+<p class="sub">What the words on the panel mean.</p>
+<ul class="facts"><li><b class="k set">ADD BEANS</b>The hopper needs beans. Unplug the machine, then add whole beans.</li>
+<li><b class="k set">INSTALL PORTAFILTER</b>The portafilter (the coffee handle) isn’t in place. Seat it in the grinding cradle to grind, or lock it in to brew.</li>
+<li><b class="k set">INSTALL HOPPER</b>The bean hopper isn’t locked on. Turn it clockwise to lock.</li>
+<li><b class="k set">ADD WATER</b>The tank is low. Fill it and seat it firmly.</li>
+<li><b class="k set">INSTALL JUG</b>The milk jug is missing. Set it on its platform with the wand inside.</li>
+<li><b class="k set">RINSE</b>It wants a quick rinse with water. Here’s how:<ol class="count"><li>Remove the portafilter.</li><li>Put a cup of 12 oz or more underneath.</li><li>Press <span class="nw"><kbd>START BREW</kbd>.</span></li><li>Throw the water away. It’s about 8 oz. Careful, it can burn.</li></ol></li>
+<li><b class="k set">PURGE</b>The steam wand needs clearing. With the jug off, press <span class="nw"><kbd>PURGE</kbd>.</span></li>
+<li><b class="k set">DESCALE</b>Time to clear out mineral build-up. <a href="#descale">Descale steps</a>, about 90 minutes.</li>
+<li><b class="k set">CLEAN</b>Time for a tablet clean. <a href="#cycle">Clean cycle steps</a>, about 6 minutes.</li></ul>
+<div class="box"><h3>Still stuck?</h3><p>Ninja can help by phone.</p><a class="btn main" href="tel:+18776465288">Call 1-877-646-5288</a></div>
+</section>
+<section class="view" id="learn">
+<h1>Get to know it</h1>
+<ul class="menu"><li><a class="row" href="#setup"><span><b>First-time setup</b><small>Once, when the machine is new</small></span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li><a class="row" href="#baskets"><span><b>Which basket</b><small>Single, Double or Luxe</small></span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li><a class="row" href="#buttons"><span><b>Button guide</b><small>What everything does</small></span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li><a class="row" href="#milk"><span><b>Milk guide</b><small>Foam settings and which milk</small></span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li><a class="row" href="#taste"><span><b>Fix the taste</b><small>Too bitter, too sour, too weak</small></span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li><a class="row" href="#beans"><span><b>Beans</b><small>What to buy and how to keep them</small></span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li><a class="row" href="#settings"><span><b>Settings</b><small>Beeps, eco mode, water hardness</small></span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li><a class="row" href="#safety"><span><b>Safety</b><small>A short read, worth it</small></span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a></li></ul>
+</section>
+<details class="view page" id="setup" data-tab="learn" data-steps open>
+<summary><h2>First-time setup</h2></summary>
+<div class="steps-start"></div><h3>Unpack</h3>
+<ol class="steps" role="list" start="1">
+<li><i>1</i>Remove all the packaging and tape.</li>
+<li><i>2</i>Hand-wash the parts and dry them fully.<span class="note">A little water or coffee dust in a new machine is normal. It comes from factory testing.</span></li>
+</ol>
+<h3>Test your water</h3>
+<ol class="steps" role="list" start="3">
+<li><i>3</i>Dip the water test strip for 5 to 10 seconds.</li>
+<li><i>4</i>Shake it lightly and wait 1 minute.</li>
+<li><i>5</i>Count the purple squares, from 0 to 5.</li>
+<li><i>6</i>Plug in the machine.<span class="note">The left panel shows <code>hd 5</code>.</span></li>
+<li><i>7</i>Turn the center dial to match your number of purple squares, then press the dial.</li>
+</ol>
+<h3>Add water and beans</h3>
+<ol class="steps" role="list" start="8">
+<li><i>8</i>Fill the tank with cool water to <strong>MAX</strong>.</li>
+<li><i>9</i>Unplug the machine.</li>
+<li><i>10</i>Fill the hopper (the bean container on top) with whole beans only.</li>
+<li><i>11</i>Plug it back in.</li>
+</ol>
+<h3>Flush it once, with no coffee</h3>
+<ol class="steps" role="list" start="12">
+<li><i>12</i>Put the <strong>Double</strong> basket in the portafilter (the handle that holds the coffee) and lock it in.<span class="note">Line up the orange dots, then turn until it reaches the lock arrow.</span><svg class="fig" viewBox="0 0 300 176" role="img" aria-label="The orange dot on the portafilter sits directly below the orange dot on the machine" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M62 14h176v34c0 7-5 12-12 12H74c-7 0-12-5-12-12z"/>
+<path d="M88 104h124c5 0 8 3 8 8v6c0 5-3 8-8 8H88c-5 0-8-3-8-8v-6c0-5 3-8 8-8z"/><path d="M94 126l8 26h96l8-26 M138 152v12h24v-12"/>
+<path d="M220 110h52c9 0 14 3 14 8s-5 8-14 8h-54"/>
+<circle cx="112" cy="46" r="6.500" fill="var(--accent)" stroke="none"/><circle cx="112" cy="115" r="6.500" fill="var(--accent)" stroke="none"/>
+<path d="M112 60v38" stroke="var(--accent)" stroke-dasharray="1 7" stroke-width="3"/>
+<text x="130" y="41" text-anchor="start" fill="currentColor" stroke="none" font-size="16">Machine</text><text x="126" y="87" text-anchor="start" fill="currentColor" stroke="none" font-size="16">Dots line up</text></svg></li>
+<li><i>13</i>Turn the center dial to <b class="set">CLASSIC</b>.</li>
+<li><i>14</i>Press <kbd>SIZE</kbd> to get to 12 oz.</li>
+<li><i>15</i>Put a cup of <strong>14 oz or more</strong> underneath.</li>
+<li><i>16</i>Press <span class="nw"><kbd>START BREW</kbd>.</span><p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>Never remove the portafilter while it is brewing. It is under pressure.</span></p></li>
+<li><i>17</i>Throw the water away.<p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>The water can burn.</span></p></li>
+</ol>
+<h3>Get the espresso right</h3>
+<ol class="steps" role="list" start="18">
+<li><i>18</i>Brew one double shot and throw it away.<span class="note">Follow the <a href="#espresso">Espresso recipe</a> with the Double basket.</span></li>
+<li><i>19</i>Brew a second one. This one is for you.<span class="note">The recommended grind may change over the first 2 to 3 brews. That’s normal.</span></li>
+<li><i>20</i>Do the same two shots with every new type of bean.</li>
+</ol>
+</details>
+<details class="view page" id="baskets" data-tab="learn" open>
+<summary><h2>Which basket</h2></summary>
+<ul class="facts"><li class="basket"><svg class="bask" viewBox="0 0 120 84" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M30 27h60l-3 13H33z" fill="var(--accent)" fill-opacity=".28" stroke="none"/><path d="M14 18h92 M19 18L30 26L34 40H86L90 26L101 18"/><circle cx="41.25" cy="35" r="1.600" fill="currentColor" stroke="none"/><circle cx="50.625" cy="35" r="1.600" fill="currentColor" stroke="none"/><circle cx="60" cy="35" r="1.600" fill="currentColor" stroke="none"/><circle cx="69.375" cy="35" r="1.600" fill="currentColor" stroke="none"/><circle cx="78.75" cy="35" r="1.600" fill="currentColor" stroke="none"/></svg><div><b class="k">Single</b>One small espresso.<span class="note">9 g of coffee</span></div></li><li class="basket"><svg class="bask" viewBox="0 0 120 84" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M24 27h72l-3 25H27z" fill="var(--accent)" fill-opacity=".28" stroke="none"/><path d="M14 18h92 M19 18L24 26L28 52H92L96 26L101 18"/><circle cx="37.5" cy="47" r="1.600" fill="currentColor" stroke="none"/><circle cx="48.75" cy="47" r="1.600" fill="currentColor" stroke="none"/><circle cx="60" cy="47" r="1.600" fill="currentColor" stroke="none"/><circle cx="71.25" cy="47" r="1.600" fill="currentColor" stroke="none"/><circle cx="82.5" cy="47" r="1.600" fill="currentColor" stroke="none"/></svg><div><b class="k">Double</b>Most espresso drinks, lattes and cappuccinos. Also the clean cycle and descale. This one comes installed.<span class="note">18 g of coffee</span></div></li><li class="basket"><svg class="bask" viewBox="0 0 120 84" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M20 27h80l-3 47H23z" fill="var(--accent)" fill-opacity=".28" stroke="none"/><path d="M14 18h92 M19 18L20 26L24 74H96L100 26L101 18"/><circle cx="35" cy="69" r="1.600" fill="currentColor" stroke="none"/><circle cx="47.5" cy="69" r="1.600" fill="currentColor" stroke="none"/><circle cx="60" cy="69" r="1.600" fill="currentColor" stroke="none"/><circle cx="72.5" cy="69" r="1.600" fill="currentColor" stroke="none"/><circle cx="85" cy="69" r="1.600" fill="currentColor" stroke="none"/></svg><div><b class="k">Luxe</b>The biggest. Regular coffee, over ice, cold brew and quad shots (four at once).<span class="note">40 g of coffee for a quad</span></div></li></ul>
+<p>The Luxe basket needs at least <strong>18 oz</strong> of water in the tank. For the others, stay above the <strong>MIN</strong> line.</p><p>The machine senses which basket is in and only offers drinks that fit it.</p>
+</details>
+<details class="view page" id="buttons" data-tab="learn" open>
+<summary><h2>Button guide</h2></summary>
+<ul class="facts"><li><b class="k"><kbd>POWER</kbd></b>Turns it on and off. It also turns itself off after 20 minutes.</li><li><b class="k"><kbd>START GRIND</kbd></b>Grinds the coffee. It beeps at the start and end.</li><li><b class="k"><kbd>SIZE</kbd></b>Changes the drink size. Hold it for 3 seconds to open <a href="#settings">Settings</a>.</li><li><b class="k"><kbd>TEMP/STRENGTH</kbd></b>Changes how hot or how strong. Hold it for 3 seconds to switch between the two.</li><li><b class="k">Center dial <kbd>START BREW</kbd></b>Turn it to choose a drink. Press it to start brewing.</li><li><b class="k">Grind dial</b>Sets how fine the grind is. 1 is the finest, 25 the coarsest.</li><li><b class="k"><kbd>HOT WATER</kbd></b>Hot water for tea.</li><li><b class="k"><kbd>MILK TYPE</kbd></b>Switches between <b class="set">DAIRY</b> and <b class="set">PLANT-BASED</b>.</li><li><b class="k">Froth dial <kbd>START FROTH</kbd></b>Turn it to choose the foam. Press it to start.</li><li><b class="k"><kbd>PURGE</kbd></b>Clears the steam wand.</li><li><b class="k"><kbd>CLEAN</kbd></b>Starts the <a href="#cycle">clean cycle</a>.</li><li><b class="k"><kbd>DESCALE</kbd></b>Starts the <a href="#descale">descale</a>.</li></ul><h3>Good to know</h3><ul class="dots"><li>The machine senses which basket is in and only offers drinks that fit it.</li><li>It does one thing at a time. It can’t grind and brew, brew and froth, or grind and froth together.</li><li>You can line up the froth while coffee is brewing. It waits its turn. Cold foam can run while it brews.</li><li>Brew sizes can vary by about 10%, so leave a little room in the cup.</li><li>The side storage holds the baskets, cleaning disc and brush.</li><li>The water tank holds 70 oz.</li></ul>
+</details>
+<details class="view page" id="milk" data-tab="learn" open>
+<summary><h2>Milk guide</h2></summary>
+<h3>Which foam</h3><ul class="facts"><li><b class="k set">Steamed Milk</b>Adding to regular coffee. Take the whisk out.</li><li><b class="k set">Thin</b>Latte.</li><li><b class="k set">Thick</b>Cappuccino.</li><li><b class="k set">Extra-Thick</b>Small, extra-foamy drinks.</li><li><b class="k set">Cold Foam</b>Iced drinks. It’s the snowflake, and it’s never heated.</li></ul><h3>Which milk</h3><ul class="dots"><li>Whole milk froths best.</li><li>Choose barista-style plant milk.</li><li>Coconut milk heats up but doesn’t froth well.</li></ul>
+<h3>Froth milk, step by step</h3>
+<ol class="steps" role="list" start="1">
+<li><i>1</i>Make sure the whisk is in the milk jug.</li>
+<li><i>2</i>Fill the jug to the line for your drink: <b class="set">LATTE</b> or <b class="set">CAPPUCCINO</b>.<span class="note">Stay between MIN and MAX.</span></li>
+<li><i>3</i>Dry the bottom of the jug.</li>
+<li><i>4</i>Set the jug on its platform with the steam wand inside.<svg class="fig" viewBox="0 0 300 204" role="img" aria-label="Milk jug on its platform, whisk at the bottom, with the steam wand inside the jug" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M56 180h128l10 14H46z"/>
+<path d="M74 70h92l-5 108H79z"/><path d="M74 70l-13-10 M166 92c30-4 34 58-3 56"/>
+<path d="M76.400 118h87.200l-2.800 58H79.200z" fill="var(--milk)" fill-opacity=".22" stroke="none"/><path d="M76.500 118h87"/>
+<ellipse cx="114" cy="168" rx="19" ry="5"/><path d="M95 168c4-15 34-15 38 0 M114 156v12"/>
+<path d="M138 14v28c0 8-8 12-8 22v74" stroke="var(--accent)" stroke-width="5"/>
+<text x="152" y="34" text-anchor="start" fill="currentColor" stroke="none" font-size="16">Steam wand</text><text x="210" y="190" text-anchor="start" fill="currentColor" stroke="none" font-size="16">Platform</text></svg></li>
+<li><i>5</i>Press <kbd>MILK TYPE</kbd> to choose <b class="set">DAIRY</b> or <b class="set">PLANT-BASED</b>.</li>
+<li><i>6</i>Turn the froth dial to the foam you want.</li>
+<li><i>7</i>Press <span class="nw"><kbd>START FROTH</kbd>.</span><span class="note">It beeps when it’s done.</span></li>
+<li><i>8</i>Take the jug off.<p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>The wand and jug can burn.</span></p></li>
+<li><i>9</i><strong>Wipe the wand right away</strong> with a damp cloth.<p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>Careful, it’s hot.</span></p></li>
+<li><i>10</i>Push the wand down with no jug there.<span class="note">It cleans itself with a burst of steam. If the <kbd>PURGE</kbd> light comes on, press <span class="nw"><kbd>PURGE</kbd>.</span></span></li>
+<li><i>11</i>Tap and swirl the jug to pop any big bubbles.</li>
+<li><i>12</i>Pour the milk over the coffee.<span class="note">Never froth milk inside the coffee cup.</span></li>
+</ol>
+</details>
+<details class="view page" id="taste" data-tab="learn" open>
+<summary><h2>Fix the taste</h2></summary>
+<ul class="facts"><li><b class="k">Too bitter?</b>Lower the temperature.</li><li><b class="k">Too sour?</b>Raise the temperature.</li><li><b class="k">Dark roast</b>Suits low or medium temperature.</li><li><b class="k">Light roast</b>Suits medium or high temperature.</li></ul>
+<h3>Change temperature or strength</h3>
+<ol class="steps" role="list" start="1">
+<li><i>1</i>Hold <kbd>TEMP/STRENGTH</kbd> for 3 seconds to switch between temperature and strength.</li>
+<li><i>2</i>Pick the level you want.<span class="note">Temperature can’t be changed on cold drinks.</span></li>
+</ol><h3>Espresso strength</h3><ul class="facts"><li><b class="k">4:1</b>Bigger and milder.</li><li><b class="k">2.5:1</b>The default.</li><li><b class="k">2:1</b>Smaller and stronger.</li></ul><h3>Coffee strength</h3><p>Choose mild, default or bold.</p>
+<div class="box"><p>For espresso, keep the grind at <b class="set">RECOMMENDED</b>.</p></div>
+</details>
+<details class="view page" id="beans" data-tab="learn" open>
+<summary><h2>Beans</h2></summary>
+<h3>Do</h3><ul class="dots"><li>Use whole beans only.</li><li>Use them within 20 days of the roast date for the best taste.</li><li>Unplug the machine before adding beans.</li></ul><h3>Don’t</h3><ul class="dots"><li>Never use pre-ground, frozen or flavored beans.</li><li>Don’t store beans in the fridge or freezer.</li></ul>
+</details>
+<details class="view page" id="settings" data-tab="learn" open>
+<summary><h2>Settings</h2></summary>
+<h3>Open the settings menu</h3>
+<ol class="steps" role="list" start="1">
+<li><i>1</i>Hold <kbd>SIZE</kbd> for 3 seconds.</li>
+<li><i>2</i>Turn the center dial to scroll.</li>
+<li><i>3</i>Press <kbd>START BREW</kbd> to select.</li>
+<li><i>4</i>Press <kbd>SIZE</kbd> to exit.</li>
+</ol><h3>What the codes mean</h3><ul class="facts"><li><b class="k"><code>h01</code></b>Beeps</li><li><b class="k"><code>h02</code></b>Eco mode</li><li><b class="k"><code>h03</code></b>Show the recommended grind</li><li><b class="k"><code>h04</code></b>Reset Barista Assist</li><li><b class="k"><code>h05</code></b>Factory reset<p class="warn"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z M12 10v4.500 M12 17.400v.1"/></svg><span>This erases all your settings.</span></p></li><li><b class="k"><code>h06</code></b>Froth temperature</li><li><b class="k"><code>h07</code></b>Water hardness</li></ul>
+</details>
+<details class="view page" id="safety" data-tab="learn" open>
+<summary><h2>Safety</h2></summary>
+<h3>Burns and pressure</h3><ul class="dots"><li>Never remove the portafilter during a brew. It is under pressure.</li><li>The steam wand, milk jug, group head (the part the portafilter locks into) and drained water can burn.</li></ul><h3>Power and water</h3><ul class="dots"><li>Unplug before adding beans or cleaning the grinder.</li><li>Never put water in the hopper or grinder while it is on the machine. If water gets in, call Ninja: <a href="tel:+18776465288">1-877-646-5288</a>.</li><li>Never put the machine, cord or plug in water.</li><li>Never run it without water or without the drip tray.</li></ul><h3>Where it sits</h3><ul class="dots"><li>Don’t use it under a wall cabinet.</li><li>Don’t use an extension cord.</li><li>Don’t leave it running unattended.</li><li>Keep children away.</li></ul>
+</details>
+</main>
+<nav class="tabbar" aria-label="Main"><a href="#make"><svg class="ui" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z M17 11h1.500a2.500 2.500 0 0 1 0 5H17 M8.500 5.500V3 M12.500 5.500V3"/></svg>Make</a><a href="#clean"><svg class="ui" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c4 5 6 7.500 6 11a6 6 0 0 1-12 0c0-3.500 2-6 6-11z M9 14.500a3 3 0 0 0 3 3"/></svg>Clean</a><a href="#fix"><svg class="ui" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7.500a5 5 0 0 1-6.700 5.200L7 19a2.100 2.100 0 0 1-3-3l6.300-6.300A5 5 0 0 1 16.500 4l-3 3 .5 3 3 .5z"/></svg>Fix</a><a href="#learn"><svg class="ui" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.500C10 5 7 4.500 3.500 5v13c3.500-.5 6.500 0 8.500 1.500 2-1.500 5-2 8.500-1.500V5C17 4.500 14 5 12 6.500z M12 6.500v13"/></svg>Learn</a></nav>
+<script>
+(function () {
+  'use strict';
+  var root = document.documentElement, KEY = 'coffee-guide-v1';
+  var $ = function (q, el) { return (el || document).querySelector(q); };
+  var $$ = function (q, el) { return Array.prototype.slice.call((el || document).querySelectorAll(q)); };
+  function make(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
+
+  /* ---- saved ticks and dates ---- */
+  var DATE = /^\d{4}-\d\d-\d\d$/, saved = true;
+  var data = { done: {}, ticks: {} };
+  function obj(v) { return v && typeof v === 'object' && !Array.isArray(v) ? v : {}; }
+  function keys(v) { return Array.isArray(v) ? v.filter(function (k) { return typeof k === 'string'; }) : []; }
+  function load() {
+    try {
+      var d = obj(JSON.parse(localStorage.getItem(KEY)));
+      data = { done: obj(d.done), ticks: obj(d.ticks) };
+    } catch (e) { /* blocked or damaged storage: start fresh */ }
+  }
+  function store() {
+    try { localStorage.setItem(KEY, JSON.stringify(data)); saved = true; } catch (e) { saved = false; }
+  }
+  function today() {
+    var d = new Date(), p = function (n) { return (n < 10 ? '0' : '') + n; };
+    return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate());
+  }
+  function dayNo(s) { var a = s.split('-'); return Date.UTC(+a[0], a[1] - 1, +a[2]) / 864e5; }
+  function lastDone(id) { var d = obj(data.done[id]).d; return typeof d === 'string' && DATE.test(d) ? d : null; }
+  function daysSince(id) { var d = lastDone(id); return d ? Math.max(0, dayNo(today()) - dayNo(d)) : null; }
+  function ago(n) { return n === 0 ? 'Last done today' : n === 1 ? 'Last done yesterday' : 'Last done ' + n + ' days ago'; }
+  function isDue(id) { var n = daysSince(id), every = { weekly: 7, monthly: 30 }[id]; return !!every && n !== null && n >= every; }
+
+  function ticksOf(id) {
+    var t = obj(data.ticks[id]), list = $('.check[data-list="' + id + '"]');
+    // "After each drink" and "Daily" start fresh every day.
+    if (list && list.hasAttribute('data-fresh') && t.d !== today()) return [];
+    return keys(t.k);
+  }
+  function setTicks(id, k) { data.ticks[id] = { d: today(), k: k }; }
+
+  function paint() {
+    $$('.check[data-list]').forEach(function (ul) {
+      var t = ticksOf(ul.dataset.list);
+      $$('input', ul).forEach(function (i) { i.checked = t.indexOf(i.value) > -1; });
+    });
+    $$('[data-status]').forEach(function (el) {
+      var id = el.dataset.status, n = daysSince(id);
+      el.textContent = n === null ? '' : ago(n);
+      if (isDue(id)) { el.textContent += ' · '; el.appendChild(make('span', 'due', 'Due')); }
+    });
+    $$('.done[data-done]').forEach(function (box) {
+      var id = box.dataset.done, n = daysSince(id), p = $('p', box);
+      p.textContent = n === null ? 'Not marked as done yet' : ago(n);
+      if (isDue(id)) { p.textContent += ' · '; p.appendChild(make('span', 'due', 'Due')); }
+      if (!saved) p.textContent += '. This phone is blocking saved dates, so it will be forgotten when you close the guide.';
+      $('.undo', box).hidden = !(n === 0 && obj(data.done[id]).u);
+    });
+  }
+  function markDone(id) {
+    var t = ticksOf(id), prev = lastDone(id);
+    if (prev === today() && !t.length) return; // a double tap must not wipe out the undo
+    data.done[id] = { d: today(), u: { d: prev, k: t } };
+    setTicks(id, []);
+    store(); paint();
+  }
+  function undo(id) {
+    var u = obj(obj(data.done[id]).u), k = keys(u.k), now = ticksOf(id);
+    if (typeof u.d === 'string' && DATE.test(u.d)) data.done[id] = { d: u.d }; else delete data.done[id];
+    setTicks(id, k.concat(now.filter(function (x) { return k.indexOf(x) < 0; }))); // keep anything ticked since
+    store(); paint();
+  }
+
+  function buildLists() {
+    $$('.check[data-list]').forEach(function (ul) {
+      $$('li[data-k]', ul).forEach(function (li) {
+        var label = make('label'), box = make('input');
+        box.type = 'checkbox'; box.value = li.dataset.k; box.name = ul.dataset.list + '-' + li.dataset.k;
+        label.appendChild(box); label.appendChild($('.t', li));
+        li.insertBefore(label, li.firstChild);
+      });
+      ul.addEventListener('change', function () {
+        setTicks(ul.dataset.list, $$('input:checked', ul).map(function (i) { return i.value; }));
+        store(); paint();
+      });
+    });
+    $$('.done[data-done]').forEach(function (box) {
+      var id = box.dataset.done, name = box.dataset.name;
+      var p = make('p', 'sub'), b = make('button', 'btn main', 'Done today'), u = make('button', 'btn undo', 'Undo');
+      p.setAttribute('role', 'status');
+      b.type = u.type = 'button';
+      b.setAttribute('aria-label', 'Done today: ' + name); u.setAttribute('aria-label', 'Undo: ' + name);
+      b.addEventListener('click', function () { markDone(id); });
+      u.addEventListener('click', function () { undo(id); b.focus(); });
+      box.appendChild(p); box.appendChild(b); box.appendChild(u);
+    });
+  }
+
+  /* ---- keep the screen on ---- */
+  var lock = null, wantLock = false, wakeButtons = [];
+  function paintWake(msg) {
+    wakeButtons.forEach(function (b) {
+      b.setAttribute('aria-checked', String(wantLock));
+      $('span', b).textContent = msg || 'Keep screen on';
+    });
+  }
+  function dropLock() { var l = lock; lock = null; if (l) l.release().catch(function () {}); }
+  function syncLock() {
+    if (!('wakeLock' in navigator)) return;
+    var need = wantLock && !document.hidden && !!$('.view.on .wake');
+    if (!need) return dropLock();
+    if (lock) return;
+    navigator.wakeLock.request('screen').then(function (l) {
+      if (lock || !wantLock || document.hidden || !$('.view.on .wake')) { l.release().catch(function () {}); return; }
+      lock = l;
+      l.addEventListener('release', function () { if (lock === l) lock = null; });
+    }).catch(function () {
+      if (document.hidden) return;
+      wantLock = false; paintWake('Can’t keep the screen on right now');
+    });
+  }
+  function buildWake() {
+    if (!('wakeLock' in navigator)) return;
+    // Before iOS 18.4 this did nothing inside Home Screen apps, so don't offer it there.
+    var v = /OS (\d+)_(\d+)/.exec(navigator.userAgent);
+    if (navigator.standalone && v && (+v[1] < 18 || (+v[1] === 18 && +v[2] < 4))) return;
+    $$('.page[data-steps]').forEach(function (page) {
+      var b = make('button', 'wake');
+      b.type = 'button'; b.setAttribute('role', 'switch');
+      b.appendChild(make('span')); b.appendChild(make('i'));
+      b.addEventListener('click', function () { wantLock = !wantLock; paintWake(); syncLock(); });
+      page.insertBefore(b, $('.steps-start', page));
+      wakeButtons.push(b);
+    });
+    paintWake();
+  }
+
+  /* ---- moving between screens ---- */
+  var cur = 0, pos = {};
+  function target(hash) {
+    var el = null;
+    try { el = document.getElementById(decodeURIComponent(hash.replace(/^#/, ''))); } catch (e) { /* odd link */ }
+    return el && el.classList.contains('view') ? el : $('#make');
+  }
+  function show(hash, y, focus) {
+    var v = target(hash), tab = v.dataset.tab || v.id, h = $('h1,h2', v);
+    $$('.view.on').forEach(function (e) { e.classList.remove('on'); });
+    v.classList.add('on');
+    $$('.tabbar a').forEach(function (a) {
+      if (a.hash === '#' + tab) a.setAttribute('aria-current', v.id === tab ? 'page' : 'true'); else a.removeAttribute('aria-current');
+    });
+    document.title = v.id === 'make' ? 'Coffee' : h.textContent + ' · Coffee';
+    paint(); syncLock();
+    if (focus) h.focus({ preventScroll: true });
+    window.scrollTo(0, y || 0);
+  }
+  function go(hash) {
+    pos[cur] = window.scrollY;
+    if (hash === (location.hash || '#make')) { show(hash, 0, true); return; }
+    cur += 1; delete pos[cur];
+    history.pushState({ i: cur }, '', hash);
+    show(hash, 0, true);
+  }
+  function buildNav() {
+    $$('.page').forEach(function (page) {
+      page.open = true;
+      var bar = make('div', 'bar'), b = make('button', 'back');
+      b.type = 'button'; b.innerHTML = $('.chev').outerHTML; b.appendChild(make('span', '', 'Back'));
+      b.addEventListener('click', function () { if (cur > 0) history.back(); else go('#' + page.dataset.tab); });
+      bar.appendChild(b);
+      var h = $('summary h2', page);
+      page.insertBefore(bar, page.children[1] || null);
+      page.insertBefore(h, bar.nextSibling);
+    });
+    $$('.view h1, .page > h2').forEach(function (h) { h.tabIndex = -1; });
+    $$('details.q').forEach(function (d) { d.open = false; });
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href^="#"]');
+      if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+      e.preventDefault(); go(a.hash);
+    });
+    window.addEventListener('popstate', function (e) {
+      cur = e.state && typeof e.state.i === 'number' ? e.state.i : 0;
+      show(location.hash, pos[cur], true);
+    });
+    window.addEventListener('scroll', function () { pos[cur] = window.scrollY; }, { passive: true });
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    if (history.state && typeof history.state.i === 'number') cur = history.state.i;
+    else history.replaceState({ i: 0 }, '');
+  }
+
+  /* ---- offline ---- */
+  function offline() {
+    var ok = location.protocol === 'https:' || /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
+    if (!('serviceWorker' in navigator) || !('caches' in window) || !ok) return;
+    var files = ["./","./index.html","./manifest.webmanifest","./icon-180.png","./icon-192.png","./icon-512.png"];
+    navigator.serviceWorker.register('./sw.js', { scope: './', updateViaCache: 'none' }).catch(function () {});
+    navigator.serviceWorker.ready.then(function (reg) {
+      // Reopening a paused app isn't a page load, so look for a new version then too.
+      document.addEventListener('visibilitychange', function () { if (!document.hidden) reg.update().catch(function () {}); });
+      var tries = 0;
+      (function check() {
+        // Only say "saved" when an active worker has every file in one cache.
+        caches.keys().then(function (names) {
+          return Promise.all(names.filter(function (n) { return n.indexOf('coffee-guide-') === 0; }).map(function (n) {
+            return caches.open(n).then(function (c) {
+              return Promise.all(files.map(function (f) { return c.match(new URL(f, reg.scope).href); }));
+            }).then(function (hits) { return hits.every(Boolean); });
+          }));
+        }).then(function (full) {
+          if (full.some(Boolean)) $('.offline').hidden = false;
+          else if (tries++ < 20) setTimeout(check, 500);
+        }).catch(function () {});
+      })();
+    }).catch(function () {});
+  }
+
+  try {
+    load(); buildLists(); buildWake(); buildNav();
+    show(location.hash, 0, false);
+    var refresh = function () { if (!document.hidden) { if (saved) load(); paint(); } syncLock(); };
+    document.addEventListener('visibilitychange', refresh);
+    window.addEventListener('pageshow', refresh);
+  } catch (e) {
+    root.classList.remove('js'); $$('details').forEach(function (d) { d.open = true; }); // fall back to the plain, fully readable page
+    return;
+  }
+  try { offline(); } catch (e) { /* the guide still works online */ }
+})();
+</script>
+</body>
+</html>
