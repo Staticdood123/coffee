@@ -365,7 +365,8 @@ export const daily = [
     'Crema is the foam on top of espresso. If it’s dark brown or looks burnt, the water was too hot or took too long to get through the coffee.',
     '**Grind a little coarser.** Turn the grind dial 1 to 2 numbers higher than {{RECOMMENDED}}. The coffee pours a bit faster and the crema stays lighter.',
     '**Lower the brew temperature.** Hold [[TEMP/STRENGTH]] for 3 seconds to switch to temperature, then pick a lower level. This helps most with medium-dark and dark roasts.',
-    '**Check the strength.** Use the default or a stronger espresso setting. The mildest one pushes more water through.',
+    '**Check the strength.** Set it to 2 or 3 dots. 1 dot is the mildest and pushes more water through, which can darken the crema.',
+    '**Use medium-roast beans.** Freshly roasted medium or medium-dark beans give a lighter, hazelnut-colored crema. Very dark or oily beans make it darker and thinner.',
   ]],
   ['Save a little time', [
     'You can line up the milk froth while the coffee is brewing. It starts when the coffee is done.',
