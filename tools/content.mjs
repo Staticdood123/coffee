@@ -269,6 +269,7 @@ export const jobs = [
         s('Put the tray and portafilter back. **Leave the jug off.**'),
         s('With a large cup underneath and **no coffee**, brew a 12 oz {{CLASSIC}}. Throw it away.', { note: 'Turn the center dial to {{CLASSIC}}, press [[SIZE]] to get to 12 oz, then press [[START BREW]].', warn: `${PRESSURE} The water can burn.` }),
         s('With the jug **still off**, press [[PURGE]].'),
+        s('If you took out a water filter, put it back in now. (habit)', { note: 'Keep it out until this last step, so no descaler gets into it.' }),
       ] },
     ] },
   { id: 'grinder', name: 'Clean the grinder', line: 'Weekly, with a dry brush',
