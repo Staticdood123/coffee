@@ -102,7 +102,7 @@ const L = [
   ['milk', 'Milk guide', 'Foam settings and which milk', `<h3>Which foam</h3><ul class="facts">${D.froths.map(([k, t]) => `<li><b class="k set">${k}</b>${t}</li>`).join('')}</ul><h3>Which milk</h3>${dots(D.milks)}\n${steps(D.milkSteps)}`],
   ['taste', 'Fix the taste', 'Too bitter, too sour, too weak', `${facts(D.taste)}
 ${steps(D.tasteSteps)}<h3>Espresso strength</h3>${facts(D.strengths)}<h3>Coffee strength</h3><p>Choose mild, default or bold.</p>
-<div class="box"><p>For espresso, keep the grind at <b class="set">RECOMMENDED</b>.</p></div>`],
+<div class="box"><p>Start each new bean at <b class="set">RECOMMENDED</b>. Then change the grind a little at a time, and taste again.</p></div>`],
   ['beans', 'Beans', 'What to buy and how to keep them', D.beans.map(([h, a]) => `<h3>${h}</h3>${dots(a)}`).join('')],
   ['settings', 'Settings', 'Beeps, eco mode, water hardness', `${steps(D.settingsSteps)}<h3>What the codes mean</h3>${facts(D.settings.map(([c, t, w]) => ['`' + c + '`', t, w]))}`],
   ['safety', 'Safety', 'A short read, worth it', D.safety.map(([h, a]) => `<h3>${h}</h3>${dots(a)}`).join('')],

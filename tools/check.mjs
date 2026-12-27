@@ -9,6 +9,8 @@ const SHOTS = process.env.SHOTS;
 let bad = 0;
 const ok = (c, m, extra = '') => { if (!c) bad++; console.log((c ? 'ok   ' : 'FAIL ') + m + (c ? '' : '  ' + extra)); };
 // Sections don't share anything, so they run side by side, each with its own server.
+// Playwright's waitForFunction doesn't wait for async answers, so poll by hand.
+const until = async (p, fn) => { for (let i = 0; i < 200; i++) { if (await p.evaluate(fn)) return; await new Promise((d) => setTimeout(d, 50)); } throw new Error('timed out waiting'); };
 const jobs = [];
 const section = (fn) => jobs.push(serve().then(async (s) => { try { await fn(s); } catch (e) { ok(false, 'section crashed', e.stack); } s.close(); }));
 
@@ -82,11 +84,15 @@ section(async (S) => { const { URL0 } = S;
   const files = await p2.evaluate(() => Promise.all(['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'].map((f) => fetch(f).then((r) => r.status))));
   ok(files.every((s) => s === 200), 'every file is served offline'); ok(S.hits.length === before, 'nothing reached the server while offline'); ok(!errs.length, 'no errors offline', errs.join());
   await c.setOffline(false);
+  // A cleared copy comes back after one online visit
+  await p2.evaluate(async () => { for (const n of await caches.keys()) await caches.delete(n); }); await p2.goto(URL0);
+  await until(p2, async () => { const [n] = await caches.keys(); return n && (await (await caches.open(n)).keys()).length === 6; });
+  await c.setOffline(true); await p2.reload(); ok(await p2.locator('#make').isVisible(), 'a cleared copy is saved again after one online visit'); await c.setOffline(false);
   // New version replaces the old one and leaves other sites' caches alone
   await p2.evaluate(() => caches.open('someone-elses-cache'));
   S.patch = (f, x) => f === 'sw.js' ? String(x).replace(/PREFIX \+ '\w+'/, "PREFIX + 'next'") : f === 'index.html' ? String(x).replace('What are you making?', 'NEW VERSION') : x;
   await p2.goto(URL0); await p2.evaluate(() => navigator.serviceWorker.getRegistration().then((r) => r.update()));
-  await p2.waitForFunction(async () => (await caches.keys()).sort().join() === 'coffee-guide-next,someone-elses-cache');
+  await until(p2, async () => (await caches.keys()).sort().join() === 'coffee-guide-next,someone-elses-cache');
   await p2.reload(); ok(await p2.getByText('NEW VERSION').isVisible(), 'an update replaces the old copy and only our old cache');
   await c.close();
 });

@@ -13,6 +13,9 @@ export const PRESSURE = 'Never remove the portafilter while it is brewing. It is
 const COLD_HALF = 'Cold brew makes about **half** the size shown on the screen. Pick 12 oz and you get about 6 oz.';
 const SHOT_SIZE = 'A stronger espresso setting gives you less liquid. A milder one gives you more.';
 
+const SOUR = 'Grind finer (a lower number on the grind dial).';
+const BITTER = 'Grind coarser (a higher number on the grind dial).';
+
 /* ---------- shared recipe steps ---------- */
 
 const ready = (basket) => ({
@@ -351,10 +354,12 @@ export const daily = [
   ]],
   ['For a better cup', [
     'Let go of the portafilter (the handle that holds the coffee) while it sits in the grinding cradle. The machine is weighing it.',
-    'Match {{CURRENT}} to {{RECOMMENDED}} on the grind dial every time.',
+    'Start with {{CURRENT}} matched to {{RECOMMENDED}} on the grind dial.',
     'Tamp (press the coffee flat) twice for all espresso, and for 16 or 18 oz coffee. For 6 to 14 oz, just shake it level.',
     'New bag of a different bean? Brew one double shot and throw it away. Keep the second one.',
-    'Too bitter or too sour? [Fix the taste](#taste).',
+    `**Espresso tastes sour?** ${SOUR}`,
+    `**Espresso tastes bitter?** ${BITTER}`,
+    'More ways to [fix the taste](#taste).',
   ]],
   ['Save a little time', [
     'You can line up the milk froth while the coffee is brewing. It starts when the coffee is done.',
@@ -439,7 +444,9 @@ export const milks = ['Whole milk froths best.', 'Choose barista-style plant mil
 export const milkSteps = [milk({ title: 'Froth milk, step by step', fill: 'Fill the jug to the line for your drink: {{LATTE}} or {{CAPPUCCINO}}.', tip: 'Stay between MIN and MAX.', froth: 'Turn the froth dial to the foam you want.', pour: 'Pour the milk over the coffee.' })];
 
 export const taste = [
-  ['Too bitter?', 'Lower the temperature.'], ['Too sour?', 'Raise the temperature.'],
+  ['Espresso too sour?', `${SOUR} You can also raise the temperature.`],
+  ['Espresso too bitter?', `${BITTER} You can also lower the temperature.`],
+  ['Other coffee', 'Too sour? Raise the temperature. Too bitter? Lower it.'],
   ['Dark roast', 'Suits low or medium temperature.'], ['Light roast', 'Suits medium or high temperature.'],
 ];
 export const tasteSteps = [{ title: 'Change temperature or strength', steps: [

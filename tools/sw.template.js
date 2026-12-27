@@ -4,11 +4,14 @@ const PREFIX = 'coffee-guide-';
 const CACHE = PREFIX + '__VERSION__';
 const FILES = __FILES__;
 
+const save = async () => {
+  const cache = await caches.open(CACHE);
+  await cache.addAll(FILES.map((f) => new Request(f, { cache: 'reload' })));
+};
+
 self.addEventListener('install', (event) => {
   event.waitUntil(
-    caches.open(CACHE)
-      .then((cache) => cache.addAll(FILES.map((f) => new Request(f, { cache: 'reload' }))))
-      .then(() => self.skipWaiting())
+    save().then(() => self.skipWaiting())
   );
 });
 
@@ -25,13 +28,16 @@ self.addEventListener('fetch', (event) => {
   const { request } = event;
   if (request.method !== 'GET' || new URL(request.url).origin !== self.location.origin) return;
   event.respondWith((async () => {
-    const cache = await caches.open(CACHE);
     const page = request.mode === 'navigate';
-    const hit = await cache.match(page ? './' : request, { ignoreSearch: true });
-    if (hit) return hit;
+    // Our own copy first. Mid-update it may already be gone, so then use the new version's copy.
+    const names = (await caches.keys()).filter((n) => n.startsWith(PREFIX)).sort((a, b) => (b === CACHE) - (a === CACHE));
+    for (const name of names) {
+      const hit = await caches.match(page ? './' : request, { cacheName: name, ignoreSearch: true });
+      if (hit) return hit;
+    }
     const fresh = await fetch(request);
     // If the phone ever cleared the saved copy, save it again while online.
-    if (page) event.waitUntil(cache.addAll(FILES).catch(() => {}));
+    if (page && !names.length) event.waitUntil(save().catch(() => {}));
     return fresh;
   })());
 });
