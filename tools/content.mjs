@@ -361,6 +361,12 @@ export const daily = [
     `**Espresso tastes bitter?** ${BITTER}`,
     'More ways to [fix the taste](#taste).',
   ]],
+  ['For a lighter, golden crema', [
+    'Crema is the foam on top of espresso. If it’s dark brown or looks burnt, the water was too hot or took too long to get through the coffee.',
+    '**Grind a little coarser.** Turn the grind dial 1 to 2 numbers higher than {{RECOMMENDED}}. The coffee pours a bit faster and the crema stays lighter.',
+    '**Lower the brew temperature.** Hold [[TEMP/STRENGTH]] for 3 seconds to switch to temperature, then pick a lower level. This helps most with medium-dark and dark roasts.',
+    '**Check the strength.** Use the default or a stronger espresso setting. The mildest one pushes more water through.',
+  ]],
   ['Save a little time', [
     'You can line up the milk froth while the coffee is brewing. It starts when the coffee is done.',
     'Cold foam can run while the coffee brews.',

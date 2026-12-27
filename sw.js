@@ -1,7 +1,7 @@
 // Saves the whole guide on the phone so it opens with no internet.
 // VERSION changes whenever a file changes, which makes phones fetch the new copy.
 const PREFIX = 'coffee-guide-';
-const CACHE = PREFIX + '393f4f16d9';
+const CACHE = PREFIX + '1fa94a4400';
 const FILES = [
   "./",
   "./index.html",
