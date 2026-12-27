@@ -9,6 +9,10 @@ const HOPPER = 'hopper (the bean container on top)';
 const s = (t, x = {}) => ({ t, ...x });
 export const PRESSURE = 'Never remove the portafilter while it is brewing. It is under pressure.';
 
+/* Seen on this machine in everyday use. Written once, shown in the recipes and on the tips page. */
+const COLD_HALF = 'Cold brew makes about **half** the size shown on the screen. Pick 12 oz and you get about 6 oz.';
+const SHOT_SIZE = 'A stronger espresso setting gives you less liquid. A milder one gives you more.';
+
 /* ---------- shared recipe steps ---------- */
 
 const ready = (basket) => ({
@@ -48,7 +52,7 @@ const tampTwice = {
 const tampBySize = {
   title: 'Tamp or shake',
   steps: [
-    s('Do the one that matches your size:', {
+    s('Do the one that matches the size you picked on the screen:', {
       either: [
         ['6 to 14 oz', '**Don’t tamp.** Just shake the portafilter gently to level the coffee.'],
         ['16 or 18 oz', `Push the tamp lever down firmly until it stops, release, and **do it again**. ${TAMP_WHY} The bar turns green after two good tamps.`],
@@ -67,7 +71,7 @@ const brew = ({ cup, before = [], good }) => ({
   steps: [
     ...lockIn, ...before,
     s(cup, { note: CUP_NOTE }),
-    s('Press [[START BREW]].', { note: `It beeps when it’s done.${good ? ' A good shot pours slowly and steadily, with a caramel-colored layer (crema) on top.' : ''}`, warn: PRESSURE }),
+    s('Press [[START BREW]].', { note: `It beeps when it’s done.${good ? ` A good shot pours slowly and steadily, with a caramel-colored layer (crema) on top. ${SHOT_SIZE}` : ''}`, warn: PRESSURE }),
   ],
 });
 
@@ -109,9 +113,9 @@ const cleanup = (m) => [
 
 const RINSE_STEPS = ['Remove the portafilter.', 'Put a cup of 12 oz or more underneath.', 'Press [[START BREW]].', 'Throw the water away. It’s about 8 oz. Careful, it can burn.'];
 const COLD_FIRST = 'Making hot drinks too? Make the cold ones first.';
-const sized = (names) => [
+const sized = (names, note) => [
   s(names),
-  s('Press [[SIZE]] to choose from 6 to 18 oz.'),
+  s('Press [[SIZE]] to choose from 6 to 18 oz.', { note }),
 ];
 const iceStep = s('Fill your cup with ice.', { note: 'The ice goes in **before** you brew.' });
 
@@ -164,9 +168,9 @@ export const recipes = [
     clean: cleanup(false),
   },
   {
-    id: 'cold-brew', name: 'Cold brew', group: 'Cold', line: 'Cold brew over ice, 6 to 18 oz', icon: 'coldbrew',
-    basket: 'Luxe (the biggest)', cup: 'Room for a cup full of ice plus 6 to 18 oz', tamp: 'Only for 16 or 18 oz', tip: COLD_FIRST,
-    phases: [ready('luxe'), grind(...((a) => [a[0], a.slice(1)])(sized('Turn the center dial to {{COLD BREW}}.'))), tampBySize,
+    id: 'cold-brew', name: 'Cold brew', group: 'Cold', line: 'Makes half the size you pick', icon: 'coldbrew',
+    basket: 'Luxe (the biggest)', cup: 'Room for a cup full of ice plus the coffee', tamp: 'Only for 16 or 18 oz', tip: COLD_FIRST,
+    phases: [ready('luxe'), grind(...((a) => [a[0], a.slice(1)])(sized('Turn the center dial to {{COLD BREW}}.', COLD_HALF))), tampBySize,
       brew({ before: [iceStep], cup: 'Put the cup of ice under the portafilter.' })],
     clean: cleanup(false),
   },
@@ -334,6 +338,36 @@ export { RINSE_STEPS };
 
 /* ---------- learn ---------- */
 
+export const daily = [
+  ['Before you brew', [
+    'Check the water. Stay above the MIN line, or have at least 18 oz in the tank for the Luxe basket.',
+    'Check the beans. Unplug the machine before you add more.',
+    'Pick the basket. Use the Double for espresso drinks, iced lattes too. Use the Luxe for regular coffee, iced coffee and cold brew.',
+    'Making hot and cold drinks? Make the cold ones first.',
+  ]],
+  ['How much you’ll get', [
+    COLD_HALF, SHOT_SIZE,
+    'Other brew sizes can vary by about 10%, so leave a little room in the cup.',
+  ]],
+  ['For a better cup', [
+    'Let go of the portafilter (the handle that holds the coffee) while it sits in the grinding cradle. The machine is weighing it.',
+    'Match {{CURRENT}} to {{RECOMMENDED}} on the grind dial every time.',
+    'Tamp (press the coffee flat) twice for all espresso, and for 16 or 18 oz coffee. For 6 to 14 oz, just shake it level.',
+    'New bag of a different bean? Brew one double shot and throw it away. Keep the second one.',
+    'Too bitter or too sour? [Fix the taste](#taste).',
+  ]],
+  ['Save a little time', [
+    'You can line up the milk froth while the coffee is brewing. It starts when the coffee is done.',
+    'Cold foam can run while the coffee brews.',
+    'Machine gone dark? It turns itself off after 20 minutes. Press [[POWER]].',
+  ]],
+  ['When you’re done', [
+    'Wipe the steam wand right after milk, then push it down so it cleans itself. Careful, it’s hot.',
+    'Knock out the grounds and rinse the portafilter and basket.',
+    'Tick things off in [After each drink](#after) and [Daily](#daily).',
+  ]],
+];
+
 export const setup = [
   { title: 'Unpack', steps: [
     s('Remove all the packaging and tape.'),
@@ -391,7 +425,7 @@ export const goodToKnow = [
   'The machine senses which basket is in and only offers drinks that fit it.',
   'It does one thing at a time. It can’t grind and brew, brew and froth, or grind and froth together.',
   'You can line up the froth while coffee is brewing. It waits its turn. Cold foam can run while it brews.',
-  'Brew sizes can vary by about 10%, so leave a little room in the cup.',
+  'Brew sizes can vary by about 10%, so leave a little room in the cup.', COLD_HALF, SHOT_SIZE,
   'The side storage holds the baskets, cleaning disc and brush.',
   'The water tank holds 70 oz.',
 ];
@@ -413,7 +447,7 @@ export const tasteSteps = [{ title: 'Change temperature or strength', steps: [
   s('Pick the level you want.', { note: 'Temperature can’t be changed on cold drinks.' }),
 ] }];
 export const strengths = [
-  ['4:1', 'Bigger and milder.'], ['2.5:1', 'The default.'], ['2:1', 'Smaller and stronger.'],
+  ['4:1', 'Milder, with more liquid.'], ['2.5:1', 'The default.'], ['2:1', 'Stronger, with less liquid.'],
 ];
 
 export const beans = [

@@ -94,6 +94,7 @@ ${D.problems.map(([q, a]) => fold(q, a.length > 1 ? count(a) : `<p>${md(a[0])}</
 
 /* Learn */
 const L = [
+  ['tips', 'Daily use and tips', 'Small things that help every day', D.daily.map(([h, a]) => `<h3>${h}</h3>${dots(a)}`).join('')],
   ['setup', 'First-time setup', 'Once, when the machine is new', steps(D.setup), true],
   ['baskets', 'Which basket', 'Single, Double or Luxe', `<ul class="facts">${D.baskets.map(([n, k, t, g]) => `<li class="basket">${basket(n)}<div><b class="k">${k}</b>${t}<span class="note">${g}</span></div></li>`).join('')}</ul>
 <p>The Luxe basket needs at least <strong>18 oz</strong> of water in the tank. For the others, stay above the <strong>MIN</strong> line.</p><p>The machine senses which basket is in and only offers drinks that fit it.</p>`],
